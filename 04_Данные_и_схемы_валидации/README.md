@@ -12,7 +12,7 @@
 - Графики — в ноутбуке [`eda_hw4`](notebooks/eda_hw4.ipynb).
 
 **Открыть для просмотра:**
-- Полное описание: [открыть PDF](description_v1.pdf)
+- Полное описание: [открыть PDF на Google Диске](https://drive.google.com/file/d/1Tv4EpttuvljX-_sKpNJvW3YEBWTFHs4K/view?usp=drivesdk)
 - **Таблицы для просмотра на Google Диске:** [Манифест всех 6 239 роликов](https://docs.google.com/spreadsheets/d/1NLrfvax_FybfHgRiQTpVtHKhvyAb8dFfhVqnfKv0YIw/edit?gid=676146973#gid=676146973) · [Манифест с разметкой](https://docs.google.com/spreadsheets/d/1NLrfvax_FybfHgRiQTpVtHKhvyAb8dFfhVqnfKv0YIw/edit?gid=1529830358#gid=1529830358) · [Замечания Gemini с таймкодами](https://docs.google.com/spreadsheets/d/1NLrfvax_FybfHgRiQTpVtHKhvyAb8dFfhVqnfKv0YIw/edit?gid=1489512861#gid=1489512861). В этой же книге есть две вкладки Goku.
 
 **Что собрано.** Манифест v1 — **6 239 роликов** из шести источников: AVGen-Bench 2 326, Goku Seedance-2 (вертикальные 9:16 и портретные) 1 806, VideoFeedback2 1 212, Spotlight 600, синтетика с программно вставленными дефектами 290, собственные ролики «Обернись» 5. Разбиение по историям/промптам: train 3 491, val 1 088, test 629, тест на held-out генераторах внутри VF2 154, внешний тест Spotlight 600, dev-контроль «Обернись» 5, исключено из-за пересечения промптов 272.
