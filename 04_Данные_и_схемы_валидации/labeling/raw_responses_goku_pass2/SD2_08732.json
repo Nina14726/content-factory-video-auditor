@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08732",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Examined speaker lip synchronization, hand and finger anatomy during gestures, cut continuity, and crowd realism.\",\n  \"issues\": [\n    {\n      \"start_s\": 6.5,\n      \"end_s\": 7.6,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The audience member's hand covering her mouth has distorted fingers and unnatural knuckle geometry.\",\n      \"explanation\": \"Hand anatomy on the crying spectator shows poorly defined joints and slight blending artifacts.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2309,
+  "out": 175,
+  "thinking": 1540
+ },
+ "cost_usd": 0.008163
+}

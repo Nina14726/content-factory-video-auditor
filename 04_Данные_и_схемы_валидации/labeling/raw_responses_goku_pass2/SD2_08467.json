@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08467",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked facial features, lip-sync, text overlays, hand interaction, and foot anatomy during camera pan.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.0,\n      \"end_s\": 6.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Burned-in Chinese subtitles appear on screen while the woman speaks.\",\n      \"explanation\": \"Text overlays are embedded in the video frame contrary to clean generation standards.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 10.5,\n      \"end_s\": 14.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The barefoot resting on the floor displays unnaturally elongated toes.\",\n      \"explanation\": \"Toe proportions appear slightly distorted and morph subtly as the camera moves.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2061,
+  "out": 281,
+  "thinking": 1339
+ },
+ "cost_usd": 0.00762075
+}

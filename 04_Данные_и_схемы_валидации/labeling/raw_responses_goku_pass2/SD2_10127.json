@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10127",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Checked character anatomy, lip-sync, prompt requirements, overlays, and visual consistency across all scene transitions.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 44.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent stylized logo overlay appears in the upper right corner throughout the clip.\",\n      \"explanation\": \"A static graphic watermark remains in the top right corner for the entire duration.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 28.5,\n      \"end_s\": 30.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Facial features and mouth meshes warp unnaturally as the characters kiss.\",\n      \"explanation\": \"The contact between their lips causes blending and texture distortion.\",\n      \"confidence\": 0.7\n    },\n    {\n      \"start_s\": 36.5,\n      \"end_s\": 38.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The pit bull merely opens its mouth and barks without biting the butler's suit jacket.\",\n      \"explanation\": \"The prompt specified that the dog bites the butler's suit jacket.\",\n      \"confidence\": 0.68\n    },\n    {\n      \"start_s\": 37.8,\n      \"end_s\": 39.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The princess's clavicle and chest area distort into an unnatural bulging shape during her speech.\",\n      \"explanation\": \"Chest and shoulder anatomy stretches and glitches while speaking.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 5415,
+  "out": 513,
+  "thinking": 718
+ },
+ "cost_usd": 0.0086775
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04816",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.72,\n  \"checked_notes\": \"Inspected character anatomy, armor and weapon consistency, the torch wipe transition, and environmental physics during movement across snow.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1146,
+  "out": 62,
+  "thinking": 827
+ },
+ "cost_usd": 0.00419325
+}

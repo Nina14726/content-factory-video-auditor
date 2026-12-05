@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02371",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.2,\n  \"checked_notes\": \"Checked facial features, hands, cream application physics, product label consistency, and audio lip-sync articulation.\",\n  \"issues\": [\n    {\n      \"start_s\": 6.2,\n      \"end_s\": 6.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A dab of white cream spontaneously appears on her left cheek without her hand touching it.\",\n      \"explanation\": \"Cream materializes on the cheek prior to contact while her hand moves between other areas.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 7.8,\n      \"end_s\": 9.2,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Her mouth maintains a static open smile while the spoken audio says 'Highly recommended'.\",\n      \"explanation\": \"The lip movement does not articulate the spoken line during the final phrase.\",\n      \"confidence\": 0.74\n    }\n  ]\n}",
+ "usage": {
+  "in": 1564,
+  "out": 288,
+  "thinking": 1272
+ },
+ "cost_usd": 0.007023
+}

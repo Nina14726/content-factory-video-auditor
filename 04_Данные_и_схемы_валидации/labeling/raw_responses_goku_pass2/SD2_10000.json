@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10000",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected the AI insertions across both panels, focusing on hand-object interactions, compositing boundaries, and audio-visual synchronization.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.6,\n      \"end_s\": 2.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The man's fingers clip into the lion's head with blurry edge masking while petting.\",\n      \"explanation\": \"The composited lion lacks solid contact physics, allowing the hand to penetrate the head mesh unnaturally.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 3048,
+  "out": 188,
+  "thinking": 2946
+ },
+ "cost_usd": 0.0140385
+}

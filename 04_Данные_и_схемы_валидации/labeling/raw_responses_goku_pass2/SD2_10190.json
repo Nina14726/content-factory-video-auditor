@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10190",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Examined miniature character anatomy, physics consistency across jumps, and text legibility on store signage.\",\n  \"issues\": [\n    {\n      \"start_s\": 1.0,\n      \"end_s\": 3.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The text characters printed above the price on the hanging store sign are malformed and illegible.\",\n      \"explanation\": \"Signage contains distorted pseudo-characters typical of AI rendering artifacts.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 5.0,\n      \"end_s\": 6.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The red header section of the yellow price tag contains scrambled and inconsistent glyphs.\",\n      \"explanation\": \"Overhead retail tag displays garbled pseudo-Chinese strokes.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 1957,
+  "out": 285,
+  "thinking": 1090
+ },
+ "cost_usd": 0.006624
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08961",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked transitions between editorial poses, physical floor contact during walking, hand/finger anatomy across shots, and dress text stability.\",\n  \"issues\": [\n    {\n      \"start_s\": 1.2,\n      \"end_s\": 3.4,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Right hand resting along the thigh exhibits stretching and distorted fingers during the walking motion.\",\n      \"explanation\": \"Hand anatomy distorts unnaturally against the leg while the model steps forward.\",\n      \"confidence\": 0.73\n    },\n    {\n      \"start_s\": 1.0,\n      \"end_s\": 2.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"High heels glide slightly over the studio floor surface during steps.\",\n      \"explanation\": \"Footsteps lack solid ground contact friction, causing a subtle sliding motion.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1464,
+  "out": 284,
+  "thinking": 1160
+ },
+ "cost_usd": 0.006513
+}

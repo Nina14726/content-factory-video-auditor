@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_11550",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\"verdict\":\"defects\",\"clean_confidence\":0.35,\"checked_notes\":\"Inspected facial features, skin consistency across cuts, liquid pouring physics, and hand anatomy throughout the video.\",\"issues\":[{\"start_s\":10.2,\"end_s\":11.8,\"category\":\"visual_defect\",\"subcategory\":\"physics\",\"severity\":\"minor\",\"observed_fact\":\"Multiple loose sheets of paper abruptly appear and flutter through the indoor room unnaturally.\",\"explanation\":\"The sudden appearance and floating motion of loose paper sheets in the living room look physically unnatural compared to the gentle curtain breeze.\",\"confidence\":0.72}]}",
+ "usage": {
+  "in": 1998,
+  "out": 131,
+  "thinking": 1940
+ },
+ "cost_usd": 0.00926475
+}

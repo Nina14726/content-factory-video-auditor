@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10538",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected storyboard panel grid progression, camera transitions, and visual continuity of characters during energy clashing sequences.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The 16-panel storyboard grid remains static without a glowing white border highlighting the active technique as the sequence progresses.\",\n      \"explanation\": \"The prompt specified an active camera technique highlighted by a glowing white border tracking the sequence, but the lower reference grid is static.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2033,
+  "out": 198,
+  "thinking": 575
+ },
+ "cost_usd": 0.0044235
+}

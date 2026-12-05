@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_07904",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected text consistency on the button, stall background continuity across cuts, and burned-in corner text.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 6.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A Chinese watermark reading 'AI生成' is displayed in the top-left corner.\",\n      \"explanation\": \"Burned-in text appears persistently in the upper left corner across multiple shots.\",\n      \"confidence\": 0.8\n    },\n    {\n      \"start_s\": 2.8,\n      \"end_s\": 4.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The text on the button alters from 'BUY' to distorted lettering resembling 'DK'.\",\n      \"explanation\": \"Text on the green button changes inconsistently upon impact.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 4.8,\n      \"end_s\": 9.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The wooden market stall and fruit displays vanish from around the button.\",\n      \"explanation\": \"The button shifts from resting on a market booth counter to an isolated surface in an open area.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 1474,
+  "out": 402,
+  "thinking": 699
+ },
+ "cost_usd": 0.00523425
+}

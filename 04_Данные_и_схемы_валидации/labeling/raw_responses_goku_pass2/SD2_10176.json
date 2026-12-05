@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10176",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.22,\n  \"checked_notes\": \"Checked prompt requirements regarding logos/branding, prop consistency of the pendant across shots, and visual artifacts during the punch.\",\n  \"issues\": [\n    {\n      \"start_s\": 8.5,\n      \"end_s\": 10.8,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Official Argentine Football Association (AFA) crest and brand logos appear on Mateo's training kit.\",\n      \"explanation\": \"The prompt specified no real team logo or brand branding visible.\",\n      \"confidence\": 0.88\n    },\n    {\n      \"start_s\": 14.0,\n      \"end_s\": 17.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The pendant changes from a fully intact round medallion to a broken half piece.\",\n      \"explanation\": \"In 00:14 the retrieved pendant is a full circular medal, but in 00:16-00:17 it abruptly becomes a jagged half-coin.\",\n      \"confidence\": 0.82\n    },\n    {\n      \"start_s\": 23.5,\n      \"end_s\": 26.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A static blood splatter decal appears on the pillar upon impact.\",\n      \"explanation\": \"The blood splatter on the concrete column instantly pops into place unnaturally upon fist contact.\",\n      \"confidence\": 0.74\n    }\n  ]\n}",
+ "usage": {
+  "in": 5079,
+  "out": 433,
+  "thinking": 1493
+ },
+ "cost_usd": 0.01103175
+}

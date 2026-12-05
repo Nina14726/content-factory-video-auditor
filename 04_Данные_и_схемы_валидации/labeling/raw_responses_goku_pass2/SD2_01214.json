@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01214",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected lip sync, dialogue flow, cutting continuity, and character positioning across all shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 6.8,\n      \"end_s\": 8.8,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The phrase 'I was wondering' is spoken twice back-to-back across the cut.\",\n      \"explanation\": \"The dialogue phrase repeats consecutively between the guy's close-up and the subsequent two-shot.\",\n      \"confidence\": 0.8\n    }\n  ]\n}",
+ "usage": {
+  "in": 1978,
+  "out": 178,
+  "thinking": 3361
+ },
+ "cost_usd": 0.01475475
+}

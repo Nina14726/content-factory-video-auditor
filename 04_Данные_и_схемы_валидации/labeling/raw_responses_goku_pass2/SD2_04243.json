@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04243",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked facial anatomy, cloth physics, audio-video synchronization, and unwanted text overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.5,\n      \"end_s\": 10.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Burned-in lyric subtitles appear across the lower portion of the screen.\",\n      \"explanation\": \"Text subtitles are superimposed onto the video without being requested.\",\n      \"confidence\": 0.74\n    },\n    {\n      \"start_s\": 3.6,\n      \"end_s\": 6.8,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Mouth movement remains largely static while several numbers are spoken.\",\n      \"explanation\": \"Spoken counting does not align accurately with the character's lip motion.\",\n      \"confidence\": 0.67\n    }\n  ]\n}",
+ "usage": {
+  "in": 1515,
+  "out": 276,
+  "thinking": 1236
+ },
+ "cost_usd": 0.00680625
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10241",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected continuity, prompt adherence regarding cuts and dialogue, and audio-video synchronisation.\",\n  \"issues\": [\n    {\n      \"start_s\": 6.4,\n      \"end_s\": 6.9,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"camera_editing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A hard cut transition occurs as the cat shifts onto its back.\",\n      \"explanation\": \"The prompt specified a single continuous shot without cut transitions (컷전환 없음).\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 11.2,\n      \"end_s\": 11.7,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"camera_editing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A cut transition occurs to a different seated pose holding hands.\",\n      \"explanation\": \"The generation introduces hard cuts contrary to the prompt requirement.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 1.8,\n      \"end_s\": 6.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The audio dialogue is spoken in Japanese while the prompt specified Korean lines.\",\n      \"explanation\": \"Spoken language does not match the prompt dialogue script.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 2039,
+  "out": 388,
+  "thinking": 682
+ },
+ "cost_usd": 0.00554175
+}

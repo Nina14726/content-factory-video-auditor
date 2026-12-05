@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00155",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character and prop continuity across cuts, specifically cat movement and bowl state between scenes.\",\n  \"issues\": [\n    {\n      \"start_s\": 1.2,\n      \"end_s\": 2.2,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The cat is shown walking through the door and cuts immediately to sitting on the bed.\",\n      \"explanation\": \"The prompt specifies the cat jumping onto the bed and running between the sleepers, which is skipped by the edit.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 7.1,\n      \"end_s\": 9.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The bowl is placed inverted over the man's head, but returns upright between pillows in the wide shot.\",\n      \"explanation\": \"Inconsistent placement and orientation of the bowl across consecutive shots.\",\n      \"confidence\": 0.74\n    }\n  ]\n}",
+ "usage": {
+  "in": 1616,
+  "out": 301,
+  "thinking": 1874
+ },
+ "cost_usd": 0.00936825
+}

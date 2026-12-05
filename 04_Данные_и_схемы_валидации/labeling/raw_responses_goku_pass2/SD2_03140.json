@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03140",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked liquid physics, text coherence across shots, transition continuity, and prompt element compliance.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 2.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The central red droplet swells and increases in physical volume without any source liquid being introduced.\",\n      \"explanation\": \"Unnatural expansion of the droplet surface creates an unnatural morphing effect.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2005,
+  "out": 172,
+  "thinking": 1364
+ },
+ "cost_usd": 0.00726375
+}

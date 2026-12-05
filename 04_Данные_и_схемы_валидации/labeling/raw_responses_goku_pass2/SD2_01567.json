@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01567",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.74,\n  \"checked_notes\": \"Inspected hand anatomy and stroke motion during initial drawing phase, transition into the 3D room, and spatial consistency of furniture and line rendering during camera roaming.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 2050,
+  "out": 71,
+  "thinking": 877
+ },
+ "cost_usd": 0.0050925
+}

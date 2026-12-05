@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03080",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.74,\n  \"checked_notes\": \"Checked hands, facial expressions, lip-sync accuracy, hair physics, and background consistency. Found no visual or audio defects.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 2977,
+  "out": 64,
+  "thinking": 1857
+ },
+ "cost_usd": 0.0094365
+}

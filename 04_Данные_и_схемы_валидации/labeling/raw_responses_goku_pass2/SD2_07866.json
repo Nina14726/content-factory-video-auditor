@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_07866",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Examined frame-by-frame visual progression of calligraphy formation, particle effects, and layout against prompt specifications.\",\n  \"issues\": [\n    {\n      \"start_s\": 6.0,\n      \"end_s\": 15.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The calligraphy characters are stacked vertically instead of arranged side by side.\",\n      \"explanation\": \"The prompt specifies the 'Slash' character on the left and 'Immortal' on the right, but the video displays them in a top-and-bottom arrangement.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 2649,
+  "out": 198,
+  "thinking": 2073
+ },
+ "cost_usd": 0.010503
+}

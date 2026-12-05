@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10541",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked layered retro UI elements, typography, hand anatomy, and prompt adherence regarding Chinese-English text specifications.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 5.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The text inside the upper retro dialog box consists of garbled pseudo-English strings.\",\n      \"explanation\": \"The layered browser pop-up displays scrambled, nonsensical text characters instead of coherent words.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 5.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The main title only displays English text without the requested Chinese elements.\",\n      \"explanation\": \"The prompt specified a Chinese-English main title, but only the English word 'FUTURE' is rendered.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1210,
+  "out": 300,
+  "thinking": 729
+ },
+ "cost_usd": 0.00476625
+}

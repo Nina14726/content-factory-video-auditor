@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04916",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Examined lip synchronization, speaker consistency across shot cuts, and facial animation artifacts.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An 'AI生成' watermark is visible in the upper-left corner throughout the clip.\",\n      \"explanation\": \"A persistent AI generation watermark overlays the top-left corner of the video frame.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 12.0,\n      \"end_s\": 15.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"story_logic\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The orange cat lip-syncs and speaks the grey cat's dialogue line instead of reacting.\",\n      \"explanation\": \"The prompt designates the grey cat to speak the entire monologue, but the orange cat's mouth moves in sync with the audio.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2024,
+  "out": 306,
+  "thinking": 875
+ },
+ "cost_usd": 0.00594675
+}

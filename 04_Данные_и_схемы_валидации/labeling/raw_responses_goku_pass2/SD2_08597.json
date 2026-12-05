@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08597",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.32,\n  \"checked_notes\": \"Inspected puppet costume elements against the prompt, frame-by-frame folding animations, and screen text overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 21.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A username handle '@djemilovdesigner' and title text are burned into the upper left corner throughout the video.\",\n      \"explanation\": \"Persistent social media watermark and text overlay are present on screen.\",\n      \"confidence\": 0.74\n    },\n    {\n      \"start_s\": 7.5,\n      \"end_s\": 21.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The puppet woman wears an embroidered doppi cap instead of a multi-layered fur hat.\",\n      \"explanation\": \"The prompt specified a multi-layered fur hat for the dough preparation and baking sequence.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2850,
+  "out": 303,
+  "thinking": 947
+ },
+ "cost_usd": 0.006825
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01206",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked transitions between costume changes, Four Symbols beast consistency, character anatomy during spins, and finger rendering when holding the orb.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.9,\n      \"end_s\": 1.9,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"blur_distortion\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A distinct ghostly double outline separates from the subject as he turns around against the black background.\",\n      \"explanation\": \"Motion interpolation creates a visible duplicate contour around the character's body during the rotation.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 12.0,\n      \"end_s\": 15.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The White Tiger symbol appears on the right with antlers/horns and dragon-like features instead of tiger anatomy.\",\n      \"explanation\": \"The creature representing the White Tiger morphs into a horned mythical beast rather than retaining tiger characteristics.\",\n      \"confidence\": 0.68\n    },\n    {\n      \"start_s\": 13.5,\n      \"end_s\": 15.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Fingers cupping the central energy orb warp and merge into the glowing sphere.\",\n      \"explanation\": \"Hand anatomy becomes distorted and blurred around the edges of the light effect.\",\n      \"confidence\": 0.65\n    }\n  ]\n}",
+ "usage": {
+  "in": 2241,
+  "out": 425,
+  "thinking": 2137
+ },
+ "cost_usd": 0.01128825
+}

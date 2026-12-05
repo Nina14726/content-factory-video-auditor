@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04084",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked frame-by-frame character animation, rune textures, physical interactions, and scene transitions against prompt requirements.\",\n  \"issues\": [\n    {\n      \"start_s\": 1.0,\n      \"end_s\": 2.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Leg armor displays English-like gibberish text reading 'DON'T IS' instead of ancient runes.\",\n      \"explanation\": \"Armor texture generates recognizable English character sequences rather than mythical rune markings.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 11.8,\n      \"end_s\": 12.6,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Warrior hovers statically in a standing pose mid-air above the dragon without falling velocity.\",\n      \"explanation\": \"The leap lacks natural downward arc and momentum, resulting in a floating sprite effect.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2461,
+  "out": 298,
+  "thinking": 718
+ },
+ "cost_usd": 0.00565575
+}

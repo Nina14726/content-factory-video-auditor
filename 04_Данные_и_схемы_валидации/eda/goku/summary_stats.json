@@ -1,0 +1,165 @@
+{
+ "n_clips": 1806,
+ "n_issues": 2128,
+ "pct_zero_issues": 22.5,
+ "pct_no_defect": 28.5,
+ "status": {
+  "revise": 1134,
+  "approved": 672
+ },
+ "n_issues_dist": {
+  "0": 406,
+  "1": 747,
+  "2": 581,
+  "3": 69,
+  "4": 3
+ },
+ "n_issues_mean": 1.18,
+ "n_issues_median": 1.0,
+ "category": {
+  "script_mismatch": 1073,
+  "visual_defect": 778,
+  "directorial_issue": 277
+ },
+ "subcategory": {
+  "prompt_element_wrong": 505,
+  "prompt_element_missing": 305,
+  "camera_editing": 278,
+  "physics": 242,
+  "text_artifact": 237,
+  "anatomy": 112,
+  "object_continuity": 110,
+  "pacing": 91,
+  "blur_distortion": 72,
+  "story_logic": 53,
+  "sound": 45,
+  "concept": 34,
+  "flicker_artifact": 26,
+  "emotion_motivation": 18
+ },
+ "severity": {
+  "minor": 1340,
+  "story_breaking": 462,
+  "visual": 326
+ },
+ "cat_sub_top": {
+  "script_mismatch/prompt_element_wrong": 503,
+  "script_mismatch/prompt_element_missing": 305,
+  "visual_defect/physics": 236,
+  "visual_defect/text_artifact": 188,
+  "script_mismatch/camera_editing": 118,
+  "directorial_issue/camera_editing": 112,
+  "visual_defect/anatomy": 111,
+  "visual_defect/object_continuity": 96,
+  "visual_defect/blur_distortion": 71,
+  "directorial_issue/pacing": 49
+ },
+ "by_model": {
+  "Gemini Omni 1.0": {
+   "clips": 40,
+   "pct_zero_issues": 40.0,
+   "pct_has_defect": 55.0,
+   "pct_has_issue": 60.0,
+   "mean_issues": 0.78,
+   "pct_story_breaking": 32.5
+  },
+  "Kling 3.0": {
+   "clips": 1,
+   "pct_zero_issues": 100.0,
+   "pct_has_defect": 0.0,
+   "pct_has_issue": 0.0,
+   "mean_issues": 0.0,
+   "pct_story_breaking": 0.0
+  },
+  "Seedance 1.0": {
+   "clips": 355,
+   "pct_zero_issues": 21.1,
+   "pct_has_defect": 72.1,
+   "pct_has_issue": 78.9,
+   "mean_issues": 1.19,
+   "pct_story_breaking": 15.2
+  },
+  "Seedance 2.0": {
+   "clips": 1410,
+   "pct_zero_issues": 22.3,
+   "pct_has_defect": 71.8,
+   "pct_has_issue": 77.7,
+   "mean_issues": 1.19,
+   "pct_story_breaking": 26.5
+  }
+ },
+ "by_aspect": {
+  "near_9x16": {
+   "clips": 1281,
+   "pct_zero_issues": 24.3,
+   "pct_has_defect": 71.0,
+   "pct_has_issue": 75.7,
+   "mean_issues": 1.16,
+   "pct_story_breaking": 18.3
+  },
+  "other_portrait": {
+   "clips": 525,
+   "pct_zero_issues": 18.1,
+   "pct_has_defect": 72.8,
+   "pct_has_issue": 81.9,
+   "mean_issues": 1.23,
+   "pct_story_breaking": 39.0
+  }
+ },
+ "by_model_x_aspect": {
+  "Gemini Omni 1.0|near_9x16": "54.5% of 33",
+  "Gemini Omni 1.0|other_portrait": "57.1% of 7",
+  "Kling 3.0|near_9x16": "0.0% of 1",
+  "Seedance 1.0|near_9x16": "72.1% of 283",
+  "Seedance 1.0|other_portrait": "72.2% of 72",
+  "Seedance 2.0|near_9x16": "71.3% of 964",
+  "Seedance 2.0|other_portrait": "73.1% of 446"
+ },
+ "scores_mean": {
+  "gemini_score_idea_concept": 6.42,
+  "gemini_score_story_dramaturgy": 6.0,
+  "gemini_score_visual_execution": 6.55,
+  "gemini_score_editing_pacing": 6.31,
+  "gemini_score_prompt_adherence": 6.09,
+  "gemini_score_story_logic": 6.31
+ },
+ "sev_by_cat": {
+  "directorial_issue": {
+   "minor": 187,
+   "story_breaking": 42,
+   "visual": 48
+  },
+  "script_mismatch": {
+   "minor": 630,
+   "story_breaking": 323,
+   "visual": 120
+  },
+  "visual_defect": {
+   "minor": 523,
+   "story_breaking": 97,
+   "visual": 158
+  }
+ },
+ "clean_candidates": 406,
+ "clean_by_model": {
+  "Seedance 2.0": 314,
+  "Seedance 1.0": 75,
+  "Gemini Omni 1.0": 16,
+  "Kling 3.0": 1
+ },
+ "clean_by_aspect": {
+  "near_9x16": 311,
+  "other_portrait": 95
+ },
+ "clean_5_60_720": 374,
+ "status_vs_issues": {
+  "approved": {
+   "false": 266,
+   "true": 406
+  },
+  "revise": {
+   "false": 1134,
+   "true": 0
+  }
+ }
+}

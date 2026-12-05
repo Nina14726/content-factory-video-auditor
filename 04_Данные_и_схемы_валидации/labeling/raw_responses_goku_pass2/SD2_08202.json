@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08202",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.74,\n  \"checked_notes\": \"Checked facial anatomy, tear rendering, jewelry consistency, and background coherence across the extended zoom-out shot.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1912,
+  "out": 60,
+  "thinking": 878
+ },
+ "cost_usd": 0.0049515
+}

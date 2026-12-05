@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02277",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked transitions, vehicle badge and windshield text legibility, anatomy, and motion continuity across the transition from toy to real vehicle.\",\n  \"issues\": [\n    {\n      \"start_s\": 5.2,\n      \"end_s\": 7.3,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The windshield banner text on the race car alters and misspells the brand name as 'PORSTCHE'.\",\n      \"explanation\": \"Text on the car banner morphs and exhibits an extra letter and distorted font styling.\",\n      \"confidence\": 0.76\n    }\n  ]\n}",
+ "usage": {
+  "in": 2147,
+  "out": 189,
+  "thinking": 869
+ },
+ "cost_usd": 0.00557775
+}

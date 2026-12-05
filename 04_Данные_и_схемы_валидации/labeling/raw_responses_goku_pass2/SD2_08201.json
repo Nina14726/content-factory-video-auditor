@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08201",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character anatomy across the continuous camera rotation, overhead crane perspective, and particle dynamics.\",\n  \"issues\": [\n    {\n      \"start_s\": 12.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The monk's seated body becomes anatomically distorted from the top-down angle, showing an unnatural single arm protruding into the vortex.\",\n      \"explanation\": \"During the overhead crane move, the monk's torso and limbs warp into an indistinct shape with flawed proportions.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1952,
+  "out": 192,
+  "thinking": 2888
+ },
+ "cost_usd": 0.013014
+}

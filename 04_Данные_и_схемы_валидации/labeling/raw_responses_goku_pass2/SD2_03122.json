@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03122",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.82,\n  \"checked_notes\": \"Inspected player anatomy, jersey and shorts number consistency across cuts, ball flight physics, net deformation, and audio-visual synchronization.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 2001,
+  "out": 65,
+  "thinking": 8380
+ },
+ "cost_usd": 0.0331695
+}

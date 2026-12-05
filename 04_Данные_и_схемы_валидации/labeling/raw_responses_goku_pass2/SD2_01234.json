@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01234",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Checked lip-sync accuracy, prop handling across turns, and adherence to character actions.\",\n  \"issues\": [\n    {\n      \"start_s\": 7.8,\n      \"end_s\": 10.0,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The consort visibly mouths the off-screen eunuch's dialogue.\",\n      \"explanation\": \"Her mouth movements synchronise directly with the male eunuch line instead of remaining silent or reacting.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 12.5,\n      \"end_s\": 15.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"She does not cover her face with the fan when turned around.\",\n      \"explanation\": \"The prompt specified she turns and covers her face with the round fan, but her hands remain down.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 2242,
+  "out": 292,
+  "thinking": 1397
+ },
+ "cost_usd": 0.00801525
+}

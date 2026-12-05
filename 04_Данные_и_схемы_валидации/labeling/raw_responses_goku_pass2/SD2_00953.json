@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00953",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.28,\n  \"checked_notes\": \"Checked prompt alignment across all scene milestones, character hand interactions on the keyboard, and anatomical/object consistency during transformations.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 1.8,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A hand is resting on and pressing the keyboard keys.\",\n      \"explanation\": \"The prompt required the keyboard to type autonomously without fingers pressing it.\",\n      \"confidence\": 0.74\n    },\n    {\n      \"start_s\": 4.1,\n      \"end_s\": 6.3,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Keyboard keycaps distort and warp irregularly beneath the digits.\",\n      \"explanation\": \"Key surfaces melt and lose structural shape between keypresses during the transformation.\",\n      \"confidence\": 0.71\n    }\n  ]\n}",
+ "usage": {
+  "in": 2501,
+  "out": 282,
+  "thinking": 1240
+ },
+ "cost_usd": 0.00758325
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08650",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character actions against the prompt, cut transitions, and continuity of rocket exhaust effects across scene changes.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 1.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The penguin does not strap itself into the sled.\",\n      \"explanation\": \"The clip begins with the penguin already seated and operating the controls, omitting the strapping-in action requested.\",\n      \"confidence\": 0.68\n    },\n    {\n      \"start_s\": 2.5,\n      \"end_s\": 3.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Rocket flame disappears during the jump shot.\",\n      \"explanation\": \"After igniting in the previous shot, the rocket nozzle shows no active flame during the crest jump, reappearing fully lit in the subsequent cut.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1305,
+  "out": 299,
+  "thinking": 2241
+ },
+ "cost_usd": 0.01050375
+}

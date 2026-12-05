@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01856",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\"verdict\":\"defects\",\"clean_confidence\":0.3,\"checked_notes\":\"Inspected character integration, occlusion handling during character crossings, and transitions.\",\"issues\":[{\"start_s\":9.6,\"end_s\":10.5,\"category\":\"visual_defect\",\"subcategory\":\"physics\",\"severity\":\"visual\",\"observed_fact\":\"The blonde 3D character model clips and unnaturally merges through the passing dancers on stage.\",\"explanation\":\"Occlusion failure causes the foreground and background dancers to intersect and glitch through the character model.\",\"confidence\":0.72}]}",
+ "usage": {
+  "in": 1931,
+  "out": 119,
+  "thinking": 606
+ },
+ "cost_usd": 0.004167
+}

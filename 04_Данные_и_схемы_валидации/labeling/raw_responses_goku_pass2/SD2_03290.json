@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03290",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.72,\n  \"checked_notes\": \"Checked frame-by-frame 360-degree turntable rotation, hand anatomy, clothing details, and seamless background consistency against all prompt instructions.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1416,
+  "out": 69,
+  "thinking": 1051
+ },
+ "cost_usd": 0.005262
+}

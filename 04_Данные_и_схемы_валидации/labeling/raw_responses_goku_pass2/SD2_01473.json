@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01473",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.78,\n  \"checked_notes\": \"Reviewed the calligraphic rendering, stroke evolution, and particle dynamics against prompt requirements. Verified the formation and correctness of characters '拿幸' and red text '烽火戏诸侯' with no visual artifacts detected.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 2619,
+  "out": 82,
+  "thinking": 533
+ },
+ "cost_usd": 0.0042705
+}

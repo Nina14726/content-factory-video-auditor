@@ -1,0 +1,2 @@
+file,error
+SD2_01602.json,"TypeError('the JSON object must be str, bytes or bytearray, not NoneType')"

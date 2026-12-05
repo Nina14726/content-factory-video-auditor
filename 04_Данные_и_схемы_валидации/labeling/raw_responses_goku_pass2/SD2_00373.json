@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00373",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.75,\n  \"checked_notes\": \"Inspected 3D spatial consistency across the full orbit, frozen bullet-time physics of the character and groceries, anatomical correctness of hands and limbs, and background geometry.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 2029,
+  "out": 73,
+  "thinking": 3787
+ },
+ "cost_usd": 0.01599675
+}

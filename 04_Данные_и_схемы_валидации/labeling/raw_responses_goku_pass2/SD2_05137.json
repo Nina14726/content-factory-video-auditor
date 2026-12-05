@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_05137",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected anatomical stability, object continuity during barbell/dumbbell transitions, camera movement adherence, and on-screen text overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Burned-in Chinese subtitles appear in the upper-left portion of the frame throughout the video.\",\n      \"explanation\": \"Text overlays correspond to the narration but are present without being requested.\",\n      \"confidence\": 0.8\n    },\n    {\n      \"start_s\": 5.0,\n      \"end_s\": 7.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"camera_editing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The camera framing stays fixed instead of dropping toward the floor.\",\n      \"explanation\": \"The prompt instructed the camera to drop to the ground to show the barbell underneath, but the shot maintains a static level.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 2287,
+  "out": 301,
+  "thinking": 1651
+ },
+ "cost_usd": 0.00903525
+}

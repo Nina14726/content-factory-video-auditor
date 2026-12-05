@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01336",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked weapon geometry, muzzle flash synchronization, shell casing physics, and facial animation across the shot.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.8,\n      \"end_s\": 2.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A tall top-mounted box magazine visible on the receiver in the close-up disappears as the camera pulls back.\",\n      \"explanation\": \"The prominent vertical magazine vanishes from the gun body during the camera move.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 4.0,\n      \"end_s\": 7.4,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Shell casings eject and firing sounds play without corresponding muzzle flashes until midway through the burst.\",\n      \"explanation\": \"Continuous gunfire and cycling are shown for over three seconds before any muzzle blast effects appear.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1576,
+  "out": 295,
+  "thinking": 1674
+ },
+ "cost_usd": 0.00856575
+}

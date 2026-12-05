@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_09261",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected split-screen generation against reference footage and input images, focusing on character anatomy, limb consistency, and visible UI watermarks.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 8.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A faint 'AI' text overlay appears persistently in the top-left corner of the generated combat panel.\",\n      \"explanation\": \"Visible burned-in AI generation watermark in the upper-left quadrant.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 2.0,\n      \"end_s\": 3.4,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The red-clad fighter's face and left arm warp and blend momentarily into his vest during the punch and recoil animation.\",\n      \"explanation\": \"Anatomical integrity deteriorates briefly during fast hand exchanges.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1270,
+  "out": 304,
+  "thinking": 706
+ },
+ "cost_usd": 0.00474
+}

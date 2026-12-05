@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10343",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character animations, prompt constraints on subtitles, and facial lip-sync during voice line delivery.\",\n  \"issues\": [\n    {\n      \"start_s\": 13.5,\n      \"end_s\": 15.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Burned-in Japanese text overlay 'セーフ！' appears at the bottom of the screen.\",\n      \"explanation\": \"The prompt specified 'No subtitles', but on-screen text is displayed.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 13.5,\n      \"end_s\": 15.0,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A spoken dialogue line plays while the character's mouth stays completely closed.\",\n      \"explanation\": \"Speech audio lacks matching mouth animation.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2481,
+  "out": 289,
+  "thinking": 799
+ },
+ "cost_usd": 0.00594075
+}

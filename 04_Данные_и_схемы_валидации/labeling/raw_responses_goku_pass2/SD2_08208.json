@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08208",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Examined drone descent continuity, subject appearance on the street, facial detail and eye transition consistency against prompt specifications.\",\n  \"issues\": [\n    {\n      \"start_s\": 1.8,\n      \"end_s\": 2.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The subject abruptly appears on the street centerline during the descent rather than being present in the high-altitude framing.\",\n      \"explanation\": \"Street center is empty initially, with the subject popping into view as camera altitude decreases rapidly.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 3.8,\n      \"end_s\": 5.2,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The woman does not blink during the close-up shot.\",\n      \"explanation\": \"Prompt requested natural blinking during the face close-up, but her eyes remain unblinking.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1820,
+  "out": 303,
+  "thinking": 1295
+ },
+ "cost_usd": 0.0073575
+}

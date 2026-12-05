@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10185",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\"verdict\":\"defects\",\"clean_confidence\":0.68,\"checked_notes\":\"Inspected ball physics, soil transformation transition, roots graphic, and label typography on the product bottle.\",\"issues\":[{\"start_s\":10.5,\"end_s\":14.8,\"category\":\"visual_defect\",\"subcategory\":\"text_artifact\",\"severity\":\"minor\",\"observed_fact\":\"The product label exhibits garbled pseudo-text, misspellings, and slight brand name morphing from 'POPASKIN' to 'POPSKIN'.\",\"explanation\":\"The AI-generated bottle label fails to render legible fine print and changes slightly during the animation.\",\"confidence\":0.72}]}",
+ "usage": {
+  "in": 2016,
+  "out": 143,
+  "thinking": 780
+ },
+ "cost_usd": 0.00497325
+}

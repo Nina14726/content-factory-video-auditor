@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04550",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected camera transitions, architectural consistency, and on-screen overlays across the flyover sequence.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent 'AI生成' watermark is visible in the upper-left corner.\",\n      \"explanation\": \"A burned-in digital watermark appears throughout the duration of the shot.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 1980,
+  "out": 174,
+  "thinking": 576
+ },
+ "cost_usd": 0.0042975
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00668",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected character anatomy, ingredient continuity between cuts, lighting, and wok tossing physics.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 1.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The bowl contents switch from raw chicken cubes to dried chili peppers across the cut.\",\n      \"explanation\": \"At 00:00 the bowl holds plain chicken cubes, but at 00:01 it suddenly contains red chilies with peanuts appearing in midair.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 1954,
+  "out": 192,
+  "thinking": 3364
+ },
+ "cost_usd": 0.0148005
+}

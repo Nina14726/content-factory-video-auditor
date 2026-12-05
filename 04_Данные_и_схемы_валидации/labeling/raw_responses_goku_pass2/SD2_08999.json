@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08999",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.76,\n  \"checked_notes\": \"Inspected breakdancing movements, physical contacts with the floor, clothing and backpack continuity, and background reflections.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1910,
+  "out": 60,
+  "thinking": 441
+ },
+ "cost_usd": 0.00331125
+}

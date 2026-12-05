@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_05060",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected facial consistency during rotation, hand interactions in close-up, and background elements.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A Chinese text watermark reading 'AI生成' appears in the top-left corner.\",\n      \"explanation\": \"A platform overlay tag is present throughout the footage.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 8.0,\n      \"end_s\": 10.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Hand and finger geometry blurs and slightly deforms as she tucks her hair.\",\n      \"explanation\": \"Fingers show minor warping and unnatural blending near the edge of the sleeve.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1601,
+  "out": 283,
+  "thinking": 653
+ },
+ "cost_usd": 0.00471075
+}

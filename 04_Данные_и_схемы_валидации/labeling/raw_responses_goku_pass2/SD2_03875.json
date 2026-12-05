@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03875",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Examined transitions, shot-to-shot framing consistency, text legibility in the moodboard layout, and presence of overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent 'SocialSight' logo watermark is displayed at the bottom center of the frame throughout the entire duration.\",\n      \"explanation\": \"A brand logo overlay is visible across all frames.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 7.5,\n      \"end_s\": 10.5,\n      \"category\": \"directorial_issue\",\n      \"subcategory\": \"camera_editing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The fourth clip abruptly introduces rounded corner masking with visible black borders, inconsistent with the sharp rectangular frames of other clips.\",\n      \"explanation\": \"Framing style unexpectedly changes for this cut.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2023,
+  "out": 299,
+  "thinking": 1019
+ },
+ "cost_usd": 0.00645975
+}

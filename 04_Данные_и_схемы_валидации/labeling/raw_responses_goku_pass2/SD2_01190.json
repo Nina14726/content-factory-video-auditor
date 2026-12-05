@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01190",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked falling mug physics, liquid presence inside the cup, hand continuity, and audio-visual synchronization.\",\n  \"issues\": [\n    {\n      \"start_s\": 2.5,\n      \"end_s\": 5.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The mug is completely empty while falling, yet coffee suddenly appears and splashes upon impact.\",\n      \"explanation\": \"No liquid is present inside the cup during the descent, making the splash visually inconsistent.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1960,
+  "out": 177,
+  "thinking": 980
+ },
+ "cost_usd": 0.00580875
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08397",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.78,\n  \"checked_notes\": \"Inspected hand anatomy, live phone display synchronization, crowd motion, and water splash fluid dynamics across the clip.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1964,
+  "out": 61,
+  "thinking": 457
+ },
+ "cost_usd": 0.0034155
+}

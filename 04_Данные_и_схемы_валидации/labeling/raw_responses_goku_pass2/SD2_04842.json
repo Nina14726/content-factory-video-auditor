@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04842",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Carefully evaluated dancer anatomy, finger consistency, dance floor interactions, lighting continuity, and vocal lip-sync alignment against the soundtrack.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.5,\n      \"end_s\": 8.5,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Mouth movement does not phonetically match the timing and phrasing of the accompanying vocal lyrics.\",\n      \"explanation\": \"The dancer's lip motions lag and drift out of sync with the audible song phrasing during the middle verse.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1784,
+  "out": 189,
+  "thinking": 1459
+ },
+ "cost_usd": 0.007518
+}

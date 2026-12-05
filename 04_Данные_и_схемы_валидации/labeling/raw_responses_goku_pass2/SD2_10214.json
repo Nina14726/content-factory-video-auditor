@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10214",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Examined visual consistency, hand interactions, transitions, and on-screen text legibility across all scenes.\",\n  \"issues\": [\n    {\n      \"start_s\": 10.5,\n      \"end_s\": 11.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The book cover in the foreground displays garbled pseudo-text ('OIADH DIOKFEDE DIA UOAE').\",\n      \"explanation\": \"AI-generated text artifacts produce illegible nonsense characters on the prominent foreground book cover.\",\n      \"confidence\": 0.78\n    }\n  ]\n}",
+ "usage": {
+  "in": 2481,
+  "out": 190,
+  "thinking": 834
+ },
+ "cost_usd": 0.00570075
+}

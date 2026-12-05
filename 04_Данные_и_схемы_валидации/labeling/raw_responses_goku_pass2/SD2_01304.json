@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01304",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Checked liquid simulations, bottle cap continuity across cuts, and visual overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.3,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Persistent text watermark 'Yapper' appears in the top-left corner.\",\n      \"explanation\": \"A static watermark logo is superimposed over the entire duration of the clip.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 7.8,\n      \"end_s\": 10.3,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The bottle has its cap sealed and screwed back on.\",\n      \"explanation\": \"After the cap pops off and the drink is poured, the bottle abruptly reappears fully capped in the final shot.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 1627,
+  "out": 283,
+  "thinking": 786
+ },
+ "cost_usd": 0.005229
+}

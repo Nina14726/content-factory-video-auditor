@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08575",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked continuity across cuts during the car chase, specifically character presence and wardrobe props.\",\n  \"issues\": [\n    {\n      \"start_s\": 8.8,\n      \"end_s\": 11.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A pair of shoes lies abandoned on the road after the car departs, but the protagonist still wears both shoes in the next shot.\",\n      \"explanation\": \"Cut reveals a continuity inconsistency where footwear left behind on the pavement remains on the character's feet.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2320,
+  "out": 188,
+  "thinking": 1906
+ },
+ "cost_usd": 0.0095925
+}

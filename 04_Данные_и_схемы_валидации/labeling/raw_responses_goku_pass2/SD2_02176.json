@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02176",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked character anatomy, reflections in the mirror, audio-visual sync across all cuts, and gait mechanics during walking.\",\n  \"issues\": [\n    {\n      \"start_s\": 5.0,\n      \"end_s\": 7.0,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Toothbrush scrubbing audio plays while character rubs its bare paw against its cheek without a toothbrush.\",\n      \"explanation\": \"The foley sound effect depicts brisk bristled toothbrushing, but no prop exists in hand.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 13.0,\n      \"end_s\": 14.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Feet slide across the asphalt during the forward walk cycle.\",\n      \"explanation\": \"Character does not exhibit firm ground contact, causing slight sliding motion.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2089,
+  "out": 289,
+  "thinking": 1434
+ },
+ "cost_usd": 0.008028
+}

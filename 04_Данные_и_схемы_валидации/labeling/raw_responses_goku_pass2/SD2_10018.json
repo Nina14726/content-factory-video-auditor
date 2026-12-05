@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10018",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.78,\n  \"checked_notes\": \"Inspected matting edges around the subject, hand gesture anatomy, and background lighting consistency throughout the video.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 997,
+  "out": 60,
+  "thinking": 600
+ },
+ "cost_usd": 0.00322275
+}

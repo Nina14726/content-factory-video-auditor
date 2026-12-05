@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04855",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked character consistency, anatomy across pose cuts, and the newspaper dress graphic patterns.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.7,\n      \"end_s\": 6.3,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The print on the dress changes to display a prominent black silhouette figure and the headline 'THE JORU', which disappears in adjacent cuts.\",\n      \"explanation\": \"The printed graphics and text on the model's dress lack continuity between shots.\",\n      \"confidence\": 0.76\n    }\n  ]\n}",
+ "usage": {
+  "in": 1478,
+  "out": 186,
+  "thinking": 1915
+ },
+ "cost_usd": 0.00898725
+}

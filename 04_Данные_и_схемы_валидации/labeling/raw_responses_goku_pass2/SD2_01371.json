@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01371",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected the cat's motion and facial dynamics, bicycle continuity, and overlay elements throughout the clip.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 12.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent 'Yapper' text watermark is visible in the top-left corner.\",\n      \"explanation\": \"A burned-in text watermark remains overlaid over the frame throughout the video.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 7.5,\n      \"end_s\": 9.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The cat's facial features and paw motion display unnatural stretching and warping while meowing.\",\n      \"explanation\": \"The paw lift and vocal articulation show synthetic warping and unnatural physical motion.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1786,
+  "out": 290,
+  "thinking": 781
+ },
+ "cost_usd": 0.00535575
+}

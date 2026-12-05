@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03024",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected character anatomy, limb and prop continuity across shot cuts, and ice cream variations against the prompt.\",\n  \"issues\": [\n    {\n      \"start_s\": 2.5,\n      \"end_s\": 4.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The father displays two right limbs simultaneously, with one arm holding the phone to his ear and another arm holding the blue basket on the same side.\",\n      \"explanation\": \"Anatomical duplication creates an extra arm on the father's right profile during the profile walking shot.\",\n      \"confidence\": 0.76\n    },\n    {\n      \"start_s\": 12.5,\n      \"end_s\": 15.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"All ice cream cones in the cart are plain white/cream soft-serve.\",\n      \"explanation\": \"The prompt specified pink and mint soft-serve swirls alongside cream cones in the overloaded cart.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2593,
+  "out": 315,
+  "thinking": 2343
+ },
+ "cost_usd": 0.01191225
+}

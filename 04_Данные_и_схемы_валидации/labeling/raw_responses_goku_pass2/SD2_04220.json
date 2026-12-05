@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04220",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected product surface textures, text overlays, shot transitions, and stability of metallic fixtures and embroidery.\",\n  \"issues\": [\n    {\n      \"start_s\": 7.2,\n      \"end_s\": 8.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Faint ghosted text residue hovers above the bag handle before the main title text appears.\",\n      \"explanation\": \"A semi-transparent text artifact flickers briefly above the handle during the transition to the full product shot.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1499,
+  "out": 186,
+  "thinking": 783
+ },
+ "cost_usd": 0.004758
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01599",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked visual fidelity of Daoist symbols, Bagua trigrams, Chinese calligraphy consistency, and transition flow between storyboard shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 12.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Multiple Bagua trigrams exhibit incorrect line formations (such as four lines) and illegible pseudo-calligraphic glyphs around the central wheel.\",\n      \"explanation\": \"Daoist Bagua symbols and surrounding talismans morph into non-standard patterns and garbled characters rather than coherent Chinese/Daoist script.\",\n      \"confidence\": 0.76\n    },\n    {\n      \"start_s\": 5.7,\n      \"end_s\": 6.2,\n      \"category\": \"directorial_issue\",\n      \"subcategory\": \"camera_editing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Abrupt jump cut occurs between the tilted orbital perspective and the expanding talisman field.\",\n      \"explanation\": \"The camera motion abruptly snaps from an angled 3D view into a centered perspective without continuous motion blur or transitional flow.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 8.7,\n      \"end_s\": 9.1,\n      \"category\": \"directorial_issue\",\n      \"subcategory\": \"camera_editing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The expanding spherical blast cuts jarringly into the final frontal static composition.\",\n      \"explanation\": \"The visual energy expansion suddenly disappears mid-motion across a single frame cut instead of converging smoothly as scripted.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 2231,
+  "out": 448,
+  "thinking": 1465
+ },
+ "cost_usd": 0.008847
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01290",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected character hand anatomy, shot transitions, lip sync, and screen overlays throughout all shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An 'AI生成' watermark is visible in the top left corner across the video.\",\n      \"explanation\": \"A platform-generated watermark overlay remains burned into the upper-left corner.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 1.6,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The foreground POV hand and the character's reaching hand display warped finger geometry.\",\n      \"explanation\": \"Hand anatomy shows unnatural bending and blurry finger separation during the reaching motion.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 3337,
+  "out": 286,
+  "thinking": 1235
+ },
+ "cost_usd": 0.0082065
+}

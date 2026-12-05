@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04496",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.78,\n  \"checked_notes\": \"Inspected anatomical consistency, garment stability, chair geometry, and 360-degree camera orbit continuity. No visual or physics defects detected.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1303,
+  "out": 68,
+  "thinking": 2270
+ },
+ "cost_usd": 0.00974475
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03617",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\"verdict\": \"clean\", \"clean_confidence\": 0.72, \"checked_notes\": \"Inspected vehicle anatomy, tire friction physics, smoke volumetrics, and audio-visual synchronization across the entire continuous drift.\", \"issues\": []}",
+ "usage": {
+  "in": 1496,
+  "out": 53,
+  "thinking": 2766
+ },
+ "cost_usd": 0.01169325
+}

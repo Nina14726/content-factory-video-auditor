@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04230",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.78,\n  \"checked_notes\": \"Inspected anatomy during close-up hand reaches, facial consistency across cuts, text rendering on clothing, and rhythmic editing transitions.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1524,
+  "out": 64,
+  "thinking": 1007
+ },
+ "cost_usd": 0.00515925
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08651",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected anatomical continuity of the calf between cuts, tool physics during grooming, and screen overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.3,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent 'Yapper' text watermark appears in the upper right corner.\",\n      \"explanation\": \"Visible logo overlay persists across all cuts.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 7.8,\n      \"end_s\": 15.3,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The calf's ears vanish completely after the transition to the blow-dry shot.\",\n      \"explanation\": \"Prominent ears seen in preceding clips disappear beneath the rounded fur shape.\",\n      \"confidence\": 0.74\n    }\n  ]\n}",
+ "usage": {
+  "in": 2206,
+  "out": 279,
+  "thinking": 1042
+ },
+ "cost_usd": 0.00660825
+}

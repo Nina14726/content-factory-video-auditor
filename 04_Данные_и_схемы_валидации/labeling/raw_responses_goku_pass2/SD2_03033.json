@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03033",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked frame-by-frame for UI overlays, prompt adherence across all 10 shots, character actions, and visual consistency.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A persistent 3x3 numbered storyboard grid is burned into the lower half of the frame throughout the entire video.\",\n      \"explanation\": \"A reference grid layout with numbers 1 through 9 occupies the bottom section of the screen continuously.\",\n      \"confidence\": 0.76\n    },\n    {\n      \"start_s\": 8.0,\n      \"end_s\": 9.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The elderly woman is not shown striking the ball.\",\n      \"explanation\": \"The scene cuts directly from her peering over the bread to a POV shot of the ball flying, skipping the requested powerful kick action.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2208,
+  "out": 316,
+  "thinking": 1650
+ },
+ "cost_usd": 0.0090285
+}

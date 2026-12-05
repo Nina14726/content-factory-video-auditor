@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04647",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Examined character anatomy during body turns, foot interaction with the ball, and prompt requirements.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.2,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Neither foot is planted on top of the soccer ball.\",\n      \"explanation\": \"The ball rests on the grass beside the character throughout the video instead of having a foot firmly planted on it.\",\n      \"confidence\": 0.85\n    },\n    {\n      \"start_s\": 2.5,\n      \"end_s\": 5.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The character appears to balance on a single leg while turning.\",\n      \"explanation\": \"During the rotation, the second leg is completely obscured or merged behind the primary leg, creating an unnatural single-legged posture.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 1678,
+  "out": 296,
+  "thinking": 1914
+ },
+ "cost_usd": 0.009546
+}

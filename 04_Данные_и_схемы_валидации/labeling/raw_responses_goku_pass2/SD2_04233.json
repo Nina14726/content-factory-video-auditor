@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04233",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected hand anatomy and motion during face covering, floral growth transitions, and facial feature continuity.\",\n  \"issues\": [\n    {\n      \"start_s\": 4.6,\n      \"end_s\": 5.4,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Fingers slightly warp and clip into the facial greenery as hands cover the face.\",\n      \"explanation\": \"During the upward hand wipe, finger contours distort and partially merge with the surface geometry.\",\n      \"confidence\": 0.65\n    }\n  ]\n}",
+ "usage": {
+  "in": 1344,
+  "out": 177,
+  "thinking": 1019
+ },
+ "cost_usd": 0.005493
+}

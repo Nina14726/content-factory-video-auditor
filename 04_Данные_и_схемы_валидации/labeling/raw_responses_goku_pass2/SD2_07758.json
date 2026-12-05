@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_07758",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.74,\n  \"checked_notes\": \"Inspected stick figure continuity, action choreographies across all cuts, impact rings, and prompt sequence alignment.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 2662,
+  "out": 60,
+  "thinking": 669
+ },
+ "cost_usd": 0.00473025
+}

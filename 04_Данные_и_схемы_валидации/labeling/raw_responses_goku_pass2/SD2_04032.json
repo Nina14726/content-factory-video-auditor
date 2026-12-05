@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04032",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected for overlay watermarks, motion speed relative to prompt instructions, and frame transitions.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A static 'Yapper' logo is overlaid in the bottom right corner.\",\n      \"explanation\": \"A third-party branding watermark is present throughout the clip.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The video plays at standard or fast speed rather than slow motion.\",\n      \"explanation\": \"The prompt specified slow motion, but the clip is fast-paced.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1951,
+  "out": 282,
+  "thinking": 389
+ },
+ "cost_usd": 0.0039795
+}

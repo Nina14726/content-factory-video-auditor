@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01479",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.32,\n  \"checked_notes\": \"Inspected UI text legibility, model transitions across scenes, and physical continuity.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 2.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The smartphone app UI displays garbled, pseudo-text labels underneath the viewfinder.\",\n      \"explanation\": \"Interface elements contain non-standard generated text strings instead of legible words.\",\n      \"confidence\": 0.73\n    },\n    {\n      \"start_s\": 10.5,\n      \"end_s\": 12.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The 3D modeling software workspace features nonsensical pseudo-text in the top navigation bar and side panels.\",\n      \"explanation\": \"Software menu items and labels consist of AI-generated gibberish typography.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 1985,
+  "out": 292,
+  "thinking": 1299
+ },
+ "cost_usd": 0.007455
+}

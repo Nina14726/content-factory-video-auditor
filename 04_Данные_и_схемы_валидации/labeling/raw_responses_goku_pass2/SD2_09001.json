@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_09001",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.8,\n  \"checked_notes\": \"Inspected camera push-in through the entrance, crowd anatomy, foam physics on the floor, and continuity of background characters across pans.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1960,
+  "out": 65,
+  "thinking": 708
+ },
+ "cost_usd": 0.00436875
+}

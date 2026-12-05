@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02269",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected character anatomy, continuity during cloud transition, and screen overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent '@aimikoda' watermark is present in the top-right corner of the video frame.\",\n      \"explanation\": \"Social handle watermark remains visible throughout the clip.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 3.8,\n      \"end_s\": 4.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"blur_distortion\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The male character blurs heavily and deforms as he enters the dark clouds before reappearing.\",\n      \"explanation\": \"Character model breaks down into noisy blurred geometry during the storm suction shot.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1946,
+  "out": 284,
+  "thinking": 949
+ },
+ "cost_usd": 0.00608325
+}

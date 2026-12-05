@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00610",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected character hand interactions, stepping mechanics on sand, and persistent onscreen overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An 'AI生成' watermark is visible in the upper-left corner across the entire clip.\",\n      \"explanation\": \"A static burned-in AI generation tag persists in the top-left corner.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 8.8,\n      \"end_s\": 11.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The hands holding each other exhibit unstable finger geometry and unnatural blending.\",\n      \"explanation\": \"The fingers of the held hands morph and show inconsistent contact points while walking.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 2114,
+  "out": 284,
+  "thinking": 840
+ },
+ "cost_usd": 0.0058005
+}

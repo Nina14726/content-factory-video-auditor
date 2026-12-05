@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04955",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected character anatomy, motion correspondence with reference green screen footage, floor contact, and overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 8.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A small 'AI' watermark is visible in the upper-left corner of the generated animation panel.\",\n      \"explanation\": \"An AI generation logo remains burned into the top-left area throughout the sequence.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 3.5,\n      \"end_s\": 7.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Characters' feet slide and drift across the ground plane during footwork.\",\n      \"explanation\": \"Footwork lacks friction and planted grounding against the asphalt surface.\",\n      \"confidence\": 0.65\n    }\n  ]\n}",
+ "usage": {
+  "in": 1270,
+  "out": 284,
+  "thinking": 534
+ },
+ "cost_usd": 0.00402
+}

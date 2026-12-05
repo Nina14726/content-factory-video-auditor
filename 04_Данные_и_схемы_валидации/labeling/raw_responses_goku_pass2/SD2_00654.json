@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00654",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.75,\n  \"checked_notes\": \"Inspected costume transitions, hand anatomy, and background consistency across all hard cuts.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 2545,
+  "out": 55,
+  "thinking": 599
+ },
+ "cost_usd": 0.00436125
+}

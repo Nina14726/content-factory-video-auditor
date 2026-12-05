@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10013",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected model unfolding sequences, wheel contact with the surface plane, and prompt adherence regarding the car model and color.\",\n  \"issues\": [\n    {\n      \"start_s\": 2.8,\n      \"end_s\": 4.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The front wheel clips through the floor plane during unfolding.\",\n      \"explanation\": \"During transformation, the front tire intersects and sinks beneath the ground surface before resetting.\",\n      \"confidence\": 0.7\n    },\n    {\n      \"start_s\": 6.0,\n      \"end_s\": 19.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Green and white vehicle cubes are presented instead of the requested black cube model.\",\n      \"explanation\": \"The video introduces green hatchback and white van variants not described in the prompt.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 3003,
+  "out": 287,
+  "thinking": 2527
+ },
+ "cost_usd": 0.01280475
+}

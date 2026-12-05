@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01017",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.45,\n  \"checked_notes\": \"Inspected costume change transitions, hand and facial consistency across outfit changes, and physics of fluttering fabrics.\",\n  \"issues\": [\n    {\n      \"start_s\": 5.8,\n      \"end_s\": 6.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Fingers slightly distort and merge while holding the strand of hair.\",\n      \"explanation\": \"The fingers on the character's left hand lose distinct definition and blend unnaturally against the hair strand.\",\n      \"confidence\": 0.65\n    }\n  ]\n}",
+ "usage": {
+  "in": 2455,
+  "out": 178,
+  "thinking": 801
+ },
+ "cost_usd": 0.0055125
+}

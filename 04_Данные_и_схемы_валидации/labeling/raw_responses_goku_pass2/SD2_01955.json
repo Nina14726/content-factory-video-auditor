@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01955",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.78,\n  \"checked_notes\": \"Inspected menu typography, food presentation details, facial features, utensil interactions, and audio-video sync throughout the sequence.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1425,
+  "out": 63,
+  "thinking": 1403
+ },
+ "cost_usd": 0.00656625
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03268",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character anatomy, walk cycles, VFX doodle integration, and background consistency across all scene transitions.\",\n  \"issues\": [\n    {\n      \"start_s\": 8.0,\n      \"end_s\": 10.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The character exhibits foot sliding while walking along the sky bridge walkway.\",\n      \"explanation\": \"The character's shoes slip and drift across the ground plane instead of remaining planted during strides.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2220,
+  "out": 176,
+  "thinking": 1513
+ },
+ "cost_usd": 0.00799875
+}

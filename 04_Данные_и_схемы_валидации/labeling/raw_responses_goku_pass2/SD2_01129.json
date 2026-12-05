@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01129",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Examined macro liquid absorption, character hand and facial anatomy, shot transitions, and on-screen overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A Chinese AI generation watermark badge is visible in the upper-left corner throughout the entire video.\",\n      \"explanation\": \"An artificial generation tag is permanently burned into the top-left corner.\",\n      \"confidence\": 0.74\n    }\n  ]\n}",
+ "usage": {
+  "in": 2180,
+  "out": 178,
+  "thinking": 739
+ },
+ "cost_usd": 0.00507375
+}

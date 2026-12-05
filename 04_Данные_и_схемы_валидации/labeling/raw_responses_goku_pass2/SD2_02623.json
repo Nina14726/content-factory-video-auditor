@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02623",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected persistent UI overlays, prominent watermarks, and AI generation artifacts throughout the video presentation.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A prominent web address watermark is visible over the video frames.\",\n      \"explanation\": \"The watermark aigptimage.com appears burned into the center-right area across the entire clip duration.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The bottom half of the frame features a production template with pseudo-text and garbled characters.\",\n      \"explanation\": \"Concept board layout contains unreadable AI-generated text and decorative graphics embedded in the output.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1917,
+  "out": 296,
+  "thinking": 609
+ },
+ "cost_usd": 0.0048315
+}

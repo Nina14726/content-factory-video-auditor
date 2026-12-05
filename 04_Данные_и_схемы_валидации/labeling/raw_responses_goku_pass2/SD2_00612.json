@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00612",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.72,\n  \"checked_notes\": \"Inspected camera tracking, character anatomy, audio sync, and physical collapse dynamics of the chair break. No visual artifacts, continuity discrepancies, or audio flaws observed.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1908,
+  "out": 71,
+  "thinking": 330
+ },
+ "cost_usd": 0.00293475
+}

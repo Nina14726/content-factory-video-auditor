@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_05017",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.2,\n  \"checked_notes\": \"Inspected visual continuity, motion anomalies, and on-screen overlays across the entire duration.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 55.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A digital handle watermark '@ kaymakam.' remains superimposed in the upper center throughout the clip.\",\n      \"explanation\": \"Static social media watermark overlay persists over the video footage.\",\n      \"confidence\": 0.8\n    }\n  ]\n}",
+ "usage": {
+  "in": 5551,
+  "out": 171,
+  "thinking": 338
+ },
+ "cost_usd": 0.006072
+}

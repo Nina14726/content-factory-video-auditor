@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01436",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.72,\n  \"checked_notes\": \"Inspected rapid cuts, motion blur transitions, architectural structures, light trails, and glazed craft details across all montage segments for artifacts.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 2058,
+  "out": 65,
+  "thinking": 1048
+ },
+ "cost_usd": 0.00571725
+}

@@ -1,0 +1,11 @@
+{
+ "clip_id": "gold_v3_seedance",
+ "model": "gemini-3.8-flash",
+ "text": "{\n  \"status\": \"revise\",\n  \"summary\": \"The short film closely follows the narrative, shot progression, and emotional beats, but exhibits continuity inconsistencies with the photograph's torn corner and the delivery of the envelope.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 4.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The envelope does not slide under the closed door to touch the woman's boot; it is already resting on the mat as she crawls toward it.\",\n      \"explanation\": \"Omits the specific door delivery action described in the script.\",\n      \"fix_prompt\": \"Show the cream envelope actively sliding underneath the closed front door across the floor until it touches the toe of her boot.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 5.0,\n      \"end_s\": 7.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The photograph pulled from the envelope is completely intact with no missing or torn corners.\",\n      \"explanation\": \"Contradicts the prompt requirement that a triangular corner is torn away, creating an inconsistency with the final scene where the corner is reattached.\",\n      \"fix_prompt\": \"Ensure the photograph has a distinctly torn, missing triangular bottom corner when removed from the envelope.\",\n      \"confidence\": 0.85\n    }\n  ]\n}",
+ "usage": {
+  "in": 3994,
+  "out": 373,
+  "thinking": 926
+ },
+ "cost_usd": 0.00786675
+}

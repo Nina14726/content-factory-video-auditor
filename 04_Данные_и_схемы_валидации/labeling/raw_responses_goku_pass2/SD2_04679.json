@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04679",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected anatomical consistency, physics of beach interactions, and visual overlays throughout the footage.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A SocialSight logo watermark is present in the lower-right corner throughout the clip.\",\n      \"explanation\": \"A permanent digital watermark overlay appears in the bottom right corner of the video frame.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 2456,
+  "out": 174,
+  "thinking": 876
+ },
+ "cost_usd": 0.0057795
+}

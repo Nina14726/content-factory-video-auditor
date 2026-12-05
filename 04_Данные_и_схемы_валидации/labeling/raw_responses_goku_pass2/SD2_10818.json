@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10818",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.85,\n  \"checked_notes\": \"Inspected anatomical consistency, the reflection in the glass window, temporal continuity, and lip synchronization across the clip.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 4374,
+  "out": 61,
+  "thinking": 1623
+ },
+ "cost_usd": 0.0095955
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01153",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked character transformation, sword consistency, background soldier motion, and limb anatomy across rapid transitions.\",\n  \"issues\": [\n    {\n      \"start_s\": 4.1,\n      \"end_s\": 4.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A disembodied hand briefly appears at the bottom-right corner of the frame.\",\n      \"explanation\": \"An isolated hand artifact intrudes into the shot without a connected body.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 8.1,\n      \"end_s\": 13.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The greatsword hilt, crossguard, and blade proportions morph noticeably between cuts.\",\n      \"explanation\": \"The weapon lacks structural consistency, changing shape and crossguard design as the knight swings and plants it.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 3332,
+  "out": 291,
+  "thinking": 830
+ },
+ "cost_usd": 0.00670275
+}

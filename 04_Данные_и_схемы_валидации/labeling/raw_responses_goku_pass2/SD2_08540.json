@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08540",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Checked visual integrity, English signage text, hand/finger consistency during the watch demonstration, and transitions between wide and close-up angles.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An 'AI生成' watermark is visible in the upper-left corner of the frame.\",\n      \"explanation\": \"A platform-generated synthetic media label appears continuously in the top left corner.\",\n      \"confidence\": 0.7\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 2.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The English signage below the Chinese lettering has irregular spacing: 'Yiwu Int ernat ional Tra de Market'.\",\n      \"explanation\": \"The AI generated broken character spacing in the background sign text.\",\n      \"confidence\": 0.65\n    },\n    {\n      \"start_s\": 9.2,\n      \"end_s\": 10.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"blur_distortion\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The watch body and wrist distort and smear as the arm drops before cutting back to the wide view.\",\n      \"explanation\": \"Motion interpolation causes the watch hardware and forearm skin to stretch and deform unnaturally.\",\n      \"confidence\": 0.65\n    }\n  ]\n}",
+ "usage": {
+  "in": 2150,
+  "out": 421,
+  "thinking": 690
+ },
+ "cost_usd": 0.00577875
+}

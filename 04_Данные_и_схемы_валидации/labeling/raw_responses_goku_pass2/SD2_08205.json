@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08205",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected hand anatomy, magic effects consistency, and dialogue lip-synchronization across all cuts.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.3,\n      \"end_s\": 5.2,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The character's lips remain closed and motionless while full spoken dialogue plays.\",\n      \"explanation\": \"Severe lip-sync mismatch occurs during the spoken line.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2374,
+  "out": 168,
+  "thinking": 2523
+ },
+ "cost_usd": 0.01187175
+}

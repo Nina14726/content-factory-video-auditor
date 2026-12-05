@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02099",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected anatomical consistency across cuts, tool accuracy, hair physics, and ear placement on the cat.\",\n  \"issues\": [\n    {\n      \"start_s\": 6.0,\n      \"end_s\": 8.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Standard haircutting scissors are used rather than thinning shears, and they snip in the air without texturizing the fur.\",\n      \"explanation\": \"The prompt specified thinning shears rapidly texturizing the bangs, but regular shears are shown without texturizing.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 10.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The cat's ears disappear completely under the helmet-like bowl cut.\",\n      \"explanation\": \"In previous shots the ears are prominently visible, but during the final cut and reveal they vanish entirely from the head anatomy.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 2216,
+  "out": 315,
+  "thinking": 1693
+ },
+ "cost_usd": 0.009192
+}

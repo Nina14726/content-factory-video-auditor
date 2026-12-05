@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02882",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected animation continuity, frame elements, and visual overlays across all panels.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.5,\n      \"end_s\": 8.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An AI generation logo icon is visible in the upper-left corner of the bottom video panel.\",\n      \"explanation\": \"A persistent AI logo overlay appears across several animated shots in the lower panel.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 1890,
+  "out": 172,
+  "thinking": 751
+ },
+ "cost_usd": 0.00487875
+}

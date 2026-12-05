@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04262",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.32,\n  \"checked_notes\": \"Inspected outfit transitions, anatomical consistency across cuts, and typographic details on the poster layout.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 5.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Poster background contains garbled typography such as 'AIDNOG', 'VOUE', and illegible pseudo-lettering.\",\n      \"explanation\": \"Text elements on the magazine layout are distorted and misspelled pseudo-characters typical of synthetic generation.\",\n      \"confidence\": 0.74\n    }\n  ]\n}",
+ "usage": {
+  "in": 1034,
+  "out": 186,
+  "thinking": 922
+ },
+ "cost_usd": 0.0049305
+}

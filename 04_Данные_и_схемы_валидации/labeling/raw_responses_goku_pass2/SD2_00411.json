@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00411",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected shot transitions, bucket continuity across cuts, and physical plausibility of the drone umbrella.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.8,\n      \"end_s\": 4.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The woman carries only a single bucket in her right hand while walking past the woodpile.\",\n      \"explanation\": \"She picks up two buckets in the previous cut and carries two in subsequent shots, creating an inconsistent bucket count.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 1927,
+  "out": 184,
+  "thinking": 1117
+ },
+ "cost_usd": 0.006324
+}

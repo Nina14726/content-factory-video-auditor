@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02199",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Checked facial anatomy, reflections on the car, crowd consistency, and dialogue lip-sync alignment.\",\n  \"issues\": [\n    {\n      \"start_s\": 8.2,\n      \"end_s\": 10.8,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The driver's voice continues speaking dialogue while his lips remain mostly stationary and closed in a smile.\",\n      \"explanation\": \"Speech plays on the audio track without corresponding mouth articulation from the speaking character.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1896,
+  "out": 177,
+  "thinking": 767
+ },
+ "cost_usd": 0.004962
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_11293",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected product macro close-ups, transition graphics, text overlays, and AI watermarks.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 2.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A 'Generated with Seedance 2.0' watermark appears in the lower corner.\",\n      \"explanation\": \"Visible AI generator watermark present on initial frames.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 17.0,\n      \"end_s\": 18.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"flicker_artifact\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The watch crown and case edge exhibit distorted, flickering cross-hatch texture artifacts.\",\n      \"explanation\": \"Metallic texture breaks into blocky pixel noise during camera motion.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2335,
+  "out": 284,
+  "thinking": 544
+ },
+ "cost_usd": 0.00485625
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08395",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.2,\n  \"checked_notes\": \"Inspected character anatomy across all cuts, focusing on hands, feet interactions with the sand, and corner overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An 'AI生成' watermark overlay remains visible in the top-left corner throughout the entire video.\",\n      \"explanation\": \"A burned-in text tag is present across all montage shots.\",\n      \"confidence\": 0.8\n    },\n    {\n      \"start_s\": 9.0,\n      \"end_s\": 11.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The hands clasped between the girlfriend and the POV camera operator display fused, morphing digits.\",\n      \"explanation\": \"Hand geometry and finger separation degrade where the two hands touch during the hike.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 13.0,\n      \"end_s\": 14.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The hands lowering the towel blanket from above exhibit malformed, indistinct fingers.\",\n      \"explanation\": \"Anatomy on the hands holding the cloth appears distorted and poorly resolved.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2115,
+  "out": 404,
+  "thinking": 4284
+ },
+ "cost_usd": 0.01916625
+}

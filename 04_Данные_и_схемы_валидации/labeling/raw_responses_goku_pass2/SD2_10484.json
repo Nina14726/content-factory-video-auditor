@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10484",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected character anatomy, continuity between shots, and object consistency of the kite across transitions.\",\n  \"issues\": [\n    {\n      \"start_s\": 7.5,\n      \"end_s\": 8.7,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A massive duplicate kite frame appears warped across the upper sky before returning to normal scale.\",\n      \"explanation\": \"During the path shot, the kite geometry abruptly expands across the frame before resetting.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1805,
+  "out": 174,
+  "thinking": 593
+ },
+ "cost_usd": 0.00423
+}

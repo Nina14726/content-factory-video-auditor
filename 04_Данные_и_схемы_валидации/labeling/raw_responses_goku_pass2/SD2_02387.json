@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02387",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.32,\n  \"checked_notes\": \"Inspected vehicle transformation physics, road surface reflections, and screen overlays across the clip.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent 'yapper' logo is present in the top-right corner.\",\n      \"explanation\": \"The watermark overlay remains visible across all frames.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 3.0,\n      \"end_s\": 4.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The text on the bus header displays garbled letters resembling 'SCHITLOUC'.\",\n      \"explanation\": \"The destination sign contains distorted pseudo-text during the rear view.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1739,
+  "out": 281,
+  "thinking": 724
+ },
+ "cost_usd": 0.005073
+}

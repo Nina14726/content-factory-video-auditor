@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08399",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected scene transitions, kitchen staff anatomy and motion, and persistent onscreen overlays across all five shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent logo watermark ('ArtAI9') appears in the top-left corner of the video frame.\",\n      \"explanation\": \"A burned-in watermark remains fixed in the upper-left area throughout the video.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 5.2,\n      \"end_s\": 7.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Chefs along the kitchen counter exhibit distorted, melting faces and indistinct hand anatomy.\",\n      \"explanation\": \"Human figures in the kitchen shot suffer from typical generative distortion in their facial features and hands.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 2197,
+  "out": 295,
+  "thinking": 1174
+ },
+ "cost_usd": 0.0071565
+}

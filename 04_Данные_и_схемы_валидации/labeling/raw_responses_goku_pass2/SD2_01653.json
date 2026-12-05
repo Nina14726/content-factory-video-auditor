@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01653",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.32,\n  \"checked_notes\": \"Inspected character limbs, weapon continuity across cuts, and creature mouth integration during transformation scenes.\",\n  \"issues\": [\n    {\n      \"start_s\": 10.5,\n      \"end_s\": 12.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Energy beams and blade assets duplicate and clip near the character's lower body before stabilizing into a single sword.\",\n      \"explanation\": \"Energy effects and weapon geometry undergo inconsistent morphing during the emergence transition.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2023,
+  "out": 180,
+  "thinking": 1369
+ },
+ "cost_usd": 0.007326
+}

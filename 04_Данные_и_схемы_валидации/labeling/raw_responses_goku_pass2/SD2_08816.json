@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08816",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected lip synchronization across dialogue cuts, hand anatomy, and background environment text.\",\n  \"issues\": [\n    {\n      \"start_s\": 2.1,\n      \"end_s\": 4.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Nonsensical text 'Sceading' appears on the blue door sign.\",\n      \"explanation\": \"Signage contains garbled AI-generated text rather than legible hospital room information.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 8.0,\n      \"end_s\": 10.0,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Spoken line 'Did you miss it?' plays while the girl's mouth remains nearly static.\",\n      \"explanation\": \"Dialogue lacks proper mouth movement and lip-syncing.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 2089,
+  "out": 284,
+  "thinking": 723
+ },
+ "cost_usd": 0.005343
+}

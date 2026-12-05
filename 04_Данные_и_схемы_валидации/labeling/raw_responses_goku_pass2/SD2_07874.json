@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_07874",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected mecha text formation sequence, transitions, and corner overlays against prompt specifications.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Persistent app logo, user ID, and AI generation tags appear in the screen corners throughout the duration.\",\n      \"explanation\": \"Burned-in UI watermarks and generation tags remain visible across the video.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 6.8,\n      \"end_s\": 8.2,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The character '甲' appears instantly following a lightning cut instead of assembling stroke-by-stroke.\",\n      \"explanation\": \"The prompt-specified sequential stroke assembly and descending electromagnetic formation of '甲' are skipped in favor of an abrupt flash reveal.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2966,
+  "out": 308,
+  "thinking": 1324
+ },
+ "cost_usd": 0.0083445
+}

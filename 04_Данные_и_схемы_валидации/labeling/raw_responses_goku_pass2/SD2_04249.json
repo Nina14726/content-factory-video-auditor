@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04249",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Checked camera transitions against the script, inspected facial animation and lip-sync during dialogue, and examined anatomical consistency across shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 4.2,\n      \"end_s\": 5.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A direct cut occurs instead of the requested quick camera pan transition.\",\n      \"explanation\": \"The prompt specified panning the camera to the opposite side, but a hard cut is used.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 12.8,\n      \"end_s\": 15.0,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Spoken dialogue plays while the character's mouth remains closed and static.\",\n      \"explanation\": \"The male character delivers spoken lines with no corresponding mouth movement or lip sync.\",\n      \"confidence\": 0.76\n    }\n  ]\n}",
+ "usage": {
+  "in": 2025,
+  "out": 294,
+  "thinking": 1339
+ },
+ "cost_usd": 0.0076425
+}

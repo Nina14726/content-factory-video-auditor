@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02723",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected hand anatomy during crowd reactions, motion continuity during walking sequences, and presence of overlay logos.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent logo watermark labeled 'yapper' appears in the top-right corner.\",\n      \"explanation\": \"Digital watermark overlay is visible throughout the clip duration.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 8.4,\n      \"end_s\": 10.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Distorted and fused finger anatomy on the weeping guests.\",\n      \"explanation\": \"Hands brought to faces show unnatural joint blending and misshapen fingers.\",\n      \"confidence\": 0.74\n    }\n  ]\n}",
+ "usage": {
+  "in": 2368,
+  "out": 278,
+  "thinking": 775
+ },
+ "cost_usd": 0.00572475
+}

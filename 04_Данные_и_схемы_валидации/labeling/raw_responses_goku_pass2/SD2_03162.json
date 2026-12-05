@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03162",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Carefully evaluated character anatomy, movement consistency, clothing integrity during rotation, and prompt instruction adherence.\",\n  \"issues\": [\n    {\n      \"start_s\": 4.6,\n      \"end_s\": 6.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A sudden rectangular cutout opening appears on the upper back fabric of the kimono as the character turns around.\",\n      \"explanation\": \"Clothing texture glitches and reveals skin unnaturally during the turnaround motion.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 7.0,\n      \"end_s\": 8.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The character raises her hands toward chest level but does not form a heart gesture before the video cuts off.\",\n      \"explanation\": \"The prompt specified ending the sequence with a heart gesture.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1495,
+  "out": 292,
+  "thinking": 881
+ },
+ "cost_usd": 0.00552
+}

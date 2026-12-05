@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04388",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected character anatomy during movement and gestures, background consistency, and on-screen overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An 'AI生成' overlay tag appears in the upper-left corner throughout the video.\",\n      \"explanation\": \"A burned-in watermark badge is present on the top left of the frame across all shots.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 5.8,\n      \"end_s\": 7.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The raised foot and high-heeled shoe show distorted geometry and blending artifacts.\",\n      \"explanation\": \"When lifting the leg to pose, the foot contours and heel straps warp unnaturally.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 1540,
+  "out": 292,
+  "thinking": 851
+ },
+ "cost_usd": 0.00544125
+}

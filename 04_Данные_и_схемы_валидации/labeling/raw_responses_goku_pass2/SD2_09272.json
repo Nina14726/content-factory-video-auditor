@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_09272",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected text overlay consistency, hand anatomy, and background continuity.\",\n  \"issues\": [\n    {\n      \"start_s\": 2.8,\n      \"end_s\": 8.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The '400!!' text overlay disappears completely and reappears abruptly at 8.1 seconds.\",\n      \"explanation\": \"The celebratory text overlay lacks continuity, vanishing mid-clip before flashing back on screen.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An AI logo watermark is visible in the top left corner.\",\n      \"explanation\": \"A faint AI generator badge remains visible in the upper-left corner throughout the shot.\",\n      \"confidence\": 0.78\n    }\n  ]\n}",
+ "usage": {
+  "in": 1499,
+  "out": 287,
+  "thinking": 549
+ },
+ "cost_usd": 0.00425925
+}

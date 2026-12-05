@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10513",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked frame-by-frame for anatomy, prompt constraints, audio tracks, and burned-in text overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 13.0,\n      \"end_s\": 15.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Japanese burned-in subtitles appear at the bottom of the screen.\",\n      \"explanation\": \"The prompt explicitly specified no subtitles, but dialogue text is rendered.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 9.2,\n      \"end_s\": 15.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A melodic background music track plays across the final scenes.\",\n      \"explanation\": \"The prompt required no background music, but instrumental BGM is clearly audible.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 2415,
+  "out": 287,
+  "thinking": 890
+ },
+ "cost_usd": 0.006225
+}

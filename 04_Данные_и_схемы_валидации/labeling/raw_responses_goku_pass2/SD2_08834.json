@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08834",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked character anatomy, prop continuity, text overlays, and prompt adherence across all cuts.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 3.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The male lead does not flick his hand or throw the engagement ring onto the table.\",\n      \"explanation\": \"The prompt specified the male lead flicking his hand to throw the ring, but the ring is already present on the table.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 0.8,\n      \"end_s\": 2.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The ring on the table changes orientation and shape, morphing from an upright ring into two separate ring-like pieces.\",\n      \"explanation\": \"The prop abruptly morphs and splits into duplicate elements between frames.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 18.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An AI platform watermark is visible in the lower right corner throughout the video.\",\n      \"explanation\": \"Persistent generation watermark overlay on screen.\",\n      \"confidence\": 0.8\n    }\n  ]\n}",
+ "usage": {
+  "in": 2607,
+  "out": 408,
+  "thinking": 877
+ },
+ "cost_usd": 0.006774
+}

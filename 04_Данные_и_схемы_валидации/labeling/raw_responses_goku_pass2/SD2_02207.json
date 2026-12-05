@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02207",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected prop persistence, character anatomy, audience duplication, and cuts between auditorium shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 7.0,\n      \"end_s\": 8.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Multiple photographers along the rope line share near-identical facial features, glasses, and posture.\",\n      \"explanation\": \"The line of photographers shows visible duplication artifacts with identical cloned appearances.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 9.5,\n      \"end_s\": 11.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The silver clutch held in the woman's left hand disappears between walking up the stairs and accepting the trophy.\",\n      \"explanation\": \"The clutch purse vanishes abruptly between cuts with no action showing it set down or handed off.\",\n      \"confidence\": 0.76\n    }\n  ]\n}",
+ "usage": {
+  "in": 1890,
+  "out": 294,
+  "thinking": 948
+ },
+ "cost_usd": 0.006075
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08955",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Carefully evaluated finger articulation during hand dances and heart gestures, as well as corner overlays across all frames.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An 'AI生成' watermark icon is burned into the upper-left corner throughout the clip.\",\n      \"explanation\": \"Permanent digital watermark badge appears in the top left corner.\",\n      \"confidence\": 0.74\n    },\n    {\n      \"start_s\": 7.5,\n      \"end_s\": 9.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Fingers morph and blend unnaturally while forming the chest heart gesture.\",\n      \"explanation\": \"The thumbs and index fingers distort and merge as the heart gesture is created.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1716,
+  "out": 286,
+  "thinking": 501
+ },
+ "cost_usd": 0.00423825
+}

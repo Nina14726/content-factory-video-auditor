@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04883",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected Taiji and Bagua formation geometry, calligraphy legibility, and character consistency across camera shifts.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 12.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The Bagua formation features corrupted trigram symbols with irregular line counts and garbled pseudo-Chinese characters around the inner ring.\",\n      \"explanation\": \"Daoist Bagua symbols require distinct sets of three or six solid/broken lines, but the generated plate depicts inconsistent line counts and gibberish glyphs.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2241,
+  "out": 205,
+  "thinking": 1698
+ },
+ "cost_usd": 0.008817
+}

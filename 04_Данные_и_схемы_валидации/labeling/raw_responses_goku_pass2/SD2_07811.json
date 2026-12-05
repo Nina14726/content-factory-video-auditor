@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_07811",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected the television's levitation, the symmetry of the exploded view components, and consistency of the internal parts and background lighting.\",\n  \"issues\": [\n    {\n      \"start_s\": 10.0,\n      \"end_s\": 14.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A secondary mini control panel with knobs duplicates and floats outward on the far left.\",\n      \"explanation\": \"The original television only possesses dials on the right panel, but an extra dial module manifests on the left side during disassembly.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1947,
+  "out": 195,
+  "thinking": 789
+ },
+ "cost_usd": 0.00515025
+}

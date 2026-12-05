@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04293",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.73,\n  \"checked_notes\": \"Inspected character anatomy, limb movements, and line consistency across all dance choreography; no visual or audio defects detected.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1917,
+  "out": 62,
+  "thinking": 965
+ },
+ "cost_usd": 0.005289
+}

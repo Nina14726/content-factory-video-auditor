@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10824",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected character actions against storyboard requirements, hand anatomy, and on-screen text overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 5.5,\n      \"end_s\": 7.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The girl holds the cup in front of her chest instead of resting it against her cheek.\",\n      \"explanation\": \"The prompt specified pressing the thermos to her cheek, but she holds it stationary in front of her chest.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 10.0,\n      \"end_s\": 12.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The on-screen graphic contains two identical stacked lines of Chinese characters.\",\n      \"explanation\": \"The text overlay is redundantly duplicated into two lines rather than a single title line.\",\n      \"confidence\": 0.74\n    }\n  ]\n}",
+ "usage": {
+  "in": 3056,
+  "out": 300,
+  "thinking": 1314
+ },
+ "cost_usd": 0.0083445
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01945",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.32,\n  \"checked_notes\": \"Inspected character attire continuity across cuts, presence of burned-in text overlays, and audio-video sync.\",\n  \"issues\": [\n    {\n      \"start_s\": 2.0,\n      \"end_s\": 9.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Burned-in Chinese dialogue subtitles appear in the lower center portion of the screen.\",\n      \"explanation\": \"Text overlay is burned into the video frames.\",\n      \"confidence\": 0.74\n    },\n    {\n      \"start_s\": 8.8,\n      \"end_s\": 14.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Shoes are seen lying on the wet road at 00:09, but the man is fully wearing both shoes during the overhead shot.\",\n      \"explanation\": \"Footwear continuity is inconsistent across consecutive shots.\",\n      \"confidence\": 0.71\n    }\n  ]\n}",
+ "usage": {
+  "in": 2305,
+  "out": 294,
+  "thinking": 1239
+ },
+ "cost_usd": 0.0074775
+}

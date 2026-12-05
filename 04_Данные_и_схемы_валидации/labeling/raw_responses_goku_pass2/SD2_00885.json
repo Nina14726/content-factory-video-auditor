@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00885",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected character hand anatomy, facial consistency, background stability, lip synchronization, and on-screen overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An 'AI 生成' overlay tag appears in the upper-left corner across the entire clip.\",\n      \"explanation\": \"A persistent AI generation watermark is visible in the top-left portion of the frame.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 2258,
+  "out": 181,
+  "thinking": 3197
+ },
+ "cost_usd": 0.014361
+}

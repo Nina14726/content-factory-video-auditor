@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00274",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked parrot anatomy and motion, phone interaction, background door event, and prompt adherence regarding hiding the phone.\",\n  \"issues\": [\n    {\n      \"start_s\": 4.0,\n      \"end_s\": 7.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The parrot does not shove the phone between its body and quilt; the phone remains exposed on top of the duvet as the bird rests its head on it.\",\n      \"explanation\": \"The prompt specifies the bird quickly shoves the phone deep under the quilt to hide it, but the phone stays uncovered in plain sight.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 3.8,\n      \"end_s\": 4.3,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"flicker_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The phone screen snaps instantly from full illumination to completely dark between frames.\",\n      \"explanation\": \"The phone backlight cuts out instantaneously without a natural lock animation or interaction triggering screen shutoff.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1691,
+  "out": 323,
+  "thinking": 1138
+ },
+ "cost_usd": 0.006747
+}

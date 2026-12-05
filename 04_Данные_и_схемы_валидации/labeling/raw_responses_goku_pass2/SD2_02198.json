@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02198",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked foot contact with the runway floor, cut transitions between walking directions, and clothing consistency across shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 1.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The character exhibits foot sliding along the glossy floor during the walk cycle.\",\n      \"explanation\": \"Footfalls lack fixed ground contact, causing slight floating and sliding across the runway.\",\n      \"confidence\": 0.68\n    },\n    {\n      \"start_s\": 3.8,\n      \"end_s\": 4.5,\n      \"category\": \"directorial_issue\",\n      \"subcategory\": \"camera_editing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The sequence abruptly cuts from walking toward the camera back to the initial shot walking away.\",\n      \"explanation\": \"The sudden reuse of the opening rear-view tracking shot breaks sequence continuity.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1267,
+  "out": 288,
+  "thinking": 1098
+ },
+ "cost_usd": 0.00614775
+}

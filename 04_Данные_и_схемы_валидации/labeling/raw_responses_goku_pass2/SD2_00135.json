@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00135",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected the arrow release mechanics, transition to macro scale, and frame overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent 'yapper' watermark and icon appear in the upper right corner.\",\n      \"explanation\": \"Branded watermark overlay remains visible across the entire clip.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 1.5,\n      \"end_s\": 3.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The arrow abruptly changes into a bulky, polygonal projectile mid-flight.\",\n      \"explanation\": \"The arrow shaft and head distort into an irregular shape right after leaving the bow.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 2042,
+  "out": 277,
+  "thinking": 991
+ },
+ "cost_usd": 0.0062865
+}

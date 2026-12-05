@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_07829",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.78,\n  \"checked_notes\": \"Carefully evaluated facial consistency, limb and digit anatomy during the shoe removal sequence, and physical interactions between footwear and the floor.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 2001,
+  "out": 64,
+  "thinking": 706
+ },
+ "cost_usd": 0.00438825
+}

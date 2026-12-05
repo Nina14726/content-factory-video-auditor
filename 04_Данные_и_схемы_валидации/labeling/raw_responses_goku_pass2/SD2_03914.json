@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03914",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.2,\n  \"checked_notes\": \"Checked visual quality, audio sync, and storyboard scene progression against prompt descriptions.\",\n  \"issues\": [\n    {\n      \"start_s\": 8.9,\n      \"end_s\": 9.9,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Shot 10 showing the in-car helmet close-up is omitted from the playback sequence.\",\n      \"explanation\": \"The video jumps straight from shot 9 to shot 11, skipping the required in-car driver shot.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 2686,
+  "out": 186,
+  "thinking": 1437
+ },
+ "cost_usd": 0.00810075
+}

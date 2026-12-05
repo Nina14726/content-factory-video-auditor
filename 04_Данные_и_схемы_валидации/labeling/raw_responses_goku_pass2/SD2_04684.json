@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04684",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.05,\n  \"checked_notes\": \"Checked prompt timeline adherence, animation continuity, audio-visual sync, subtitles, and character actions across all three acts.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.5,\n      \"end_s\": 5.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The bottom subtitle displays '给你一00万呢'.\",\n      \"explanation\": \"The text erroneously combines the Chinese numeral '一' with Arabic digits '00' to write '一00万' instead of '一百万' or '100万'.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"start_s\": 40.5,\n      \"end_s\": 45.2,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"story_breaking\",\n      \"observed_fact\": \"The cartoon girl does not perform the aerial flip, diving elbow strike, or jump back into the phone.\",\n      \"explanation\": \"The prompt explicitly directs that after the camera crashes to the ground, the cartoon girl soars into the air, flips, dives down with a backward elbow strike stopping right before camera impact, and at the end waves and jumps back into the phone. Instead, she is already standing on the sidewalk delivering dialogue and stays there until the video ends.\",\n      \"confidence\": 0.98\n    }\n  ]\n}",
+ "usage": {
+  "in": 9134,
+  "out": 378,
+  "thinking": 4960
+ },
+ "cost_usd": 0.026868
+}

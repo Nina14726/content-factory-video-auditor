@@ -1,0 +1,11 @@
+{
+ "clip_id": "gold_v4_seedance",
+ "model": "gemini-3.8-flash",
+ "text": "{\n  \"status\": \"revise\",\n  \"summary\": \"The video follows the core narrative and character references well, but omits the envelope under the bench and misses the specified clock push-in transition.\",\n  \"issues\": [\n    {\n      \"start_s\": 1.0,\n      \"end_s\": 4.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The torn photograph lies directly on the floor under the bench rather than inside a cream envelope.\",\n      \"explanation\": \"The script specifies an old dusty cream envelope under the bench from which the photograph is retrieved.\",\n      \"fix_prompt\": \"Show an aged cream envelope under the bench, with the character reaching under and pulling out the envelope before revealing the photograph.\",\n      \"confidence\": 0.88\n    },\n    {\n      \"start_s\": 9.5,\n      \"end_s\": 11.0,\n      \"category\": \"directorial_issue\",\n      \"subcategory\": \"camera_editing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A direct cut is used to transition to the station clock instead of pushing in on the photograph clock and dissolving.\",\n      \"explanation\": \"Omits the intended thematic match-cut dissolve linking the past photograph to the current station clock.\",\n      \"fix_prompt\": \"Slowly push in on the clock face in the photograph until it fills the frame, dissolving into the identical platform clock showing 11:15.\",\n      \"confidence\": 0.84\n    }\n  ]\n}",
+ "usage": {
+  "in": 4659,
+  "out": 373,
+  "thinking": 1275
+ },
+ "cost_usd": 0.00967425
+}

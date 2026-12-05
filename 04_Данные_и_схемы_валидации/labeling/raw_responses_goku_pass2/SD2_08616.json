@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08616",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected character continuity across rapid transitions, hand and phone geometry during the fall and catch, and text rendering across scenes.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.8,\n      \"end_s\": 1.4,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The falling smartphone bends and flexes unnaturally like flexible rubber while tumbling.\",\n      \"explanation\": \"Rigid phone chassis warps into a curved shape mid-air instead of maintaining solid geometry.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 3.8,\n      \"end_s\": 4.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Nonsensical pseudo-text appears along the sleeve and shoulder of the white wetsuit.\",\n      \"explanation\": \"AI-generated garbled lettering is visible on the wetsuit fabric during the underwater sequence.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2220,
+  "out": 299,
+  "thinking": 1198
+ },
+ "cost_usd": 0.00727875
+}

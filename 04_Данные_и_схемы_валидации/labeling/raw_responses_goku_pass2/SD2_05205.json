@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_05205",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected facial anatomy, audio-prompt adherence, sequencing of emotional performance relative to audio cues, and overlaid watermarks.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 13.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A visible AI watermark and logo appears in the bottom right corner.\",\n      \"explanation\": \"Persistent platform branding overlay throughout the duration.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 4.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"pacing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The subject smiles directly at the camera before the cue is spoken at 00:04.\",\n      \"explanation\": \"The prompt specifies an expressionless state before the voice prompt instructs her to begin.\",\n      \"confidence\": 0.7\n    }\n  ]\n}",
+ "usage": {
+  "in": 2062,
+  "out": 287,
+  "thinking": 766
+ },
+ "cost_usd": 0.00549525
+}

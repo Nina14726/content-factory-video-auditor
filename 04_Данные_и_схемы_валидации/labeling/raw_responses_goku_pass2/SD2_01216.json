@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01216",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character clothing continuity, lighting consistency, and monster anatomy across scene transitions.\",\n  \"issues\": [\n    {\n      \"start_s\": 7.0,\n      \"end_s\": 8.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A dark triangular flap of fabric extends from the man's jacket down past his knee before abruptly disappearing.\",\n      \"explanation\": \"The jacket mesh glitches into a long cape-like shape on his right side and subsequently pops back to waist length.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1814,
+  "out": 184,
+  "thinking": 1796
+ },
+ "cost_usd": 0.0087855
+}

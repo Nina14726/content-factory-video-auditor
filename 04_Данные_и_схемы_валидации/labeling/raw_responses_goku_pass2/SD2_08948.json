@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08948",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Carefully evaluated character anatomy during body turns, leg lifting, and hand interactions, as well as on-screen text overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A permanent 'AI生成' watermark box is located in the upper left corner.\",\n      \"explanation\": \"The clip contains a persistent burned-in AI generation watermark tag.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 5.5,\n      \"end_s\": 7.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The lifted foot and high-heeled shoe exhibit warping and unnatural articulation.\",\n      \"explanation\": \"The heel and straps distort unnaturally while the leg is raised.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1541,
+  "out": 287,
+  "thinking": 577
+ },
+ "cost_usd": 0.00439575
+}

@@ -1,0 +1,11 @@
+{
+ "clip_id": "gold_v3_wan",
+ "model": "gemini-3.8-flash",
+ "text": "{\n  \"status\": \"revise\",\n  \"summary\": \"The video closely follows the narrative beats, but suffers from an object duplication artifact with the travel mug and contains visible written text against the prompt specification.\",\n  \"issues\": [\n    {\n      \"start_s\": 2.0,\n      \"end_s\": 4.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A duplicate burgundy tumbler appears falling to the floor while the woman still holds the original mug in her hand.\",\n      \"explanation\": \"The tumbler duplicates rather than falling from her grasp, breaking physical continuity.\",\n      \"fix_prompt\": \"Ensure the character drops her travel mug from her hand to the floor without duplicating the prop in her grasp.\",\n      \"confidence\": 0.76\n    },\n    {\n      \"start_s\": 8.5,\n      \"end_s\": 10.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Handwritten text showing '11:00 Nov 29' is shown on the back of the photograph.\",\n      \"explanation\": \"The prompt explicitly called for no captions or readable text throughout the sequence.\",\n      \"fix_prompt\": \"Remove the handwritten date and time from the back of the photo, keeping paper blank and aged.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 4008,
+  "out": 350,
+  "thinking": 721
+ },
+ "cost_usd": 0.00702225
+}

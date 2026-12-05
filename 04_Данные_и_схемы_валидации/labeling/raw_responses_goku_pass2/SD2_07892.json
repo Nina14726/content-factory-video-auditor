@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_07892",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character anatomy, hand signs, lip synchronization against audio dialogue, and screen overlays across all scenes.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An AI generation watermark label appears in the upper-left corner throughout the clip.\",\n      \"explanation\": \"Persistent 'AI生成' watermark is visible in the top-left frame.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 3.3,\n      \"end_s\": 5.5,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Spoken dialogue plays while the character maintains an entirely closed, stationary mouth.\",\n      \"explanation\": \"Speech audio lacks matching facial and lip movement on the character.\",\n      \"confidence\": 0.7\n    },\n    {\n      \"start_s\": 6.0,\n      \"end_s\": 10.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The character's clasped hands exhibit fused and malformed finger joints.\",\n      \"explanation\": \"AI generation artifact results in distorted finger anatomy during the seal pose.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2279,
+  "out": 393,
+  "thinking": 1138
+ },
+ "cost_usd": 0.0074505
+}

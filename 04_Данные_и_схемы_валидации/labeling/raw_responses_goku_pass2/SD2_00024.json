@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00024",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.75,\n  \"checked_notes\": \"Inspected anatomical stability, chair geometry, dress ruffles, and lighting consistency throughout the 360-degree orbit camera move.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1305,
+  "out": 66,
+  "thinking": 915
+ },
+ "cost_usd": 0.0046575
+}

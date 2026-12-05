@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08242",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Examined fox-to-human transformation continuity, character anatomy including hands and hair, and scene transitions across the cut points.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.0,\n      \"end_s\": 4.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The woman's hands and fingers appear misshapen and blur together when raised.\",\n      \"explanation\": \"Her fingers show unnatural jointing and blending artifacts common in synthesized hands.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1286,
+  "out": 179,
+  "thinking": 850
+ },
+ "cost_usd": 0.00482325
+}

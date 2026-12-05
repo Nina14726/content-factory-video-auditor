@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10568",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected singer lip synchronization, character anatomical consistency during movement, and layout overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 5.2,\n      \"end_s\": 8.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The main singer's arms, hands, and clothing warp unnaturally while turning.\",\n      \"explanation\": \"During the rotation, the subject's anatomy and apron straps distort and blend inconsistently.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 6.8,\n      \"end_s\": 14.5,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Mouth movements do not align accurately with the singing vocal track.\",\n      \"explanation\": \"The singer's lip shape and phoneme timing desynchronize from the Japanese lyrics.\",\n      \"confidence\": 0.68\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A static template overlay and account watermark are displayed over the lower frame.\",\n      \"explanation\": \"Burned-in explanatory Japanese text and a username watermark persist across the entire clip.\",\n      \"confidence\": 0.74\n    }\n  ]\n}",
+ "usage": {
+  "in": 1918,
+  "out": 400,
+  "thinking": 1115
+ },
+ "cost_usd": 0.00711975
+}

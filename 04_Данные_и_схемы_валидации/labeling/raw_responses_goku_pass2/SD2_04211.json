@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04211",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.78,\n  \"checked_notes\": \"Inspected montage transitions, steam physics, hand anatomy and interaction with water, and silhouette movement for visual anomalies.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1918,
+  "out": 61,
+  "thinking": 609
+ },
+ "cost_usd": 0.003951
+}

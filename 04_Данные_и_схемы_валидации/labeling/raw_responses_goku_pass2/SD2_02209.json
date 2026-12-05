@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02209",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected hand anatomy, text legibility on the bottle, lip synchronization during dialogue, and screen overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent third-party watermark logo appears in the bottom-right corner.\",\n      \"explanation\": \"The 'yapper' logo is present throughout the entirety of the video.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2181,
+  "out": 176,
+  "thinking": 809
+ },
+ "cost_usd": 0.0053295
+}

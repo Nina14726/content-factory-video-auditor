@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08335",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked wardrobe consistency, dialogue alignment, and props across shot transitions.\",\n  \"issues\": [\n    {\n      \"start_s\": 7.3,\n      \"end_s\": 8.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The female clerk wears a black work cap in the medium shot, but her cap is missing in the subsequent wide shot.\",\n      \"explanation\": \"Her black cap vanishes between cuts without explanation.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2385,
+  "out": 171,
+  "thinking": 1558
+ },
+ "cost_usd": 0.0082725
+}

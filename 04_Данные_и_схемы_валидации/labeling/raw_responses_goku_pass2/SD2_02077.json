@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02077",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected character anatomy during sword clashes, visual continuity across cuts, and presence of overlays or logos.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A digital logo and watermark reading 'SocialSight' appears in the top right corner throughout the clip.\",\n      \"explanation\": \"Persistent burned-in watermark overlay detracts from clean video generation.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 5.0,\n      \"end_s\": 6.8,\n      \"category\": \"directorial_issue\",\n      \"subcategory\": \"camera_editing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The blue warrior is repelled backward into the air at 00:05, but cuts immediately to both warriors standing locked in close combat.\",\n      \"explanation\": \"Abrupt continuity break between being flung away and being grounded in a static sword clash.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1499,
+  "out": 308,
+  "thinking": 784
+ },
+ "cost_usd": 0.00521925
+}

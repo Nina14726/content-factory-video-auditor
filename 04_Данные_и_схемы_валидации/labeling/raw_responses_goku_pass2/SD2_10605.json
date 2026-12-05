@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10605",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked for AI artifacts, anatomy, physical interactions, and prompt compliance regarding overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 13.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Burned-in Chinese dialogue subtitles appear across the lower portion of the screen.\",\n      \"explanation\": \"The prompt specified 'no subtitles', but spoken dialogue is subtitled throughout most of the clip.\",\n      \"confidence\": 0.8\n    }\n  ]\n}",
+ "usage": {
+  "in": 2875,
+  "out": 179,
+  "thinking": 924
+ },
+ "cost_usd": 0.0062925
+}

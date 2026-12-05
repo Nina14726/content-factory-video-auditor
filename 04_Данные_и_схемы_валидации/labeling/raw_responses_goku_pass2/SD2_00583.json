@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00583",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character anatomy, footwork physics during the dance sequence, hand interactions with the glasses, and crowd consistency.\",\n  \"issues\": [\n    {\n      \"start_s\": 7.2,\n      \"end_s\": 10.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The woman's shoes and ankles slide and deform unnaturally against the pavement during footwork movements.\",\n      \"explanation\": \"Lacks realistic ground contact friction and exhibits foot sliding typical of generative animation.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 12.8,\n      \"end_s\": 14.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The eyeglasses and temples warp and clip through her hair and fingers as she lifts them to her face.\",\n      \"explanation\": \"Hand-to-object interaction creates slight geometry warping and clipping around the temples and ears.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1962,
+  "out": 303,
+  "thinking": 687
+ },
+ "cost_usd": 0.005184
+}

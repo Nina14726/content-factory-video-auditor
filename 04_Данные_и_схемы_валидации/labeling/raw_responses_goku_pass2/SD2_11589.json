@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_11589",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked continuity across the match cut, character anatomy, physics during the jump, and strict alignment with prompt choreography requirements.\",\n  \"issues\": [\n    {\n      \"start_s\": 5.0,\n      \"end_s\": 10.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The character poses upright with only one foot contacting the top of the staff, rather than being suspended horizontally with both feet locked onto the rod.\",\n      \"explanation\": \"The prompt specified both feet pressing against the rod with the body suspended horizontally.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 0.5,\n      \"end_s\": 1.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The character flips into the air unnaturally without proper leg extension or ground push-off.\",\n      \"explanation\": \"Motion appears floaty and lacks physical momentum during the backflip ascent.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2010,
+  "out": 307,
+  "thinking": 1486
+ },
+ "cost_usd": 0.00823125
+}

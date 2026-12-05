@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03645",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected product structural consistency across camera rotations, environment transitions, and overlay text stability.\",\n  \"issues\": [\n    {\n      \"start_s\": 1.5,\n      \"end_s\": 3.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The speaker temporarily squashes down into a single-woofer compact box before re-expanding into a two-driver tower.\",\n      \"explanation\": \"The product model warps and loses its physical proportions during the swirling particle animation.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A static 'yapper' watermark remains stamped in the top-right corner across all frames.\",\n      \"explanation\": \"Platform logo watermark is persistently superimposed over the footage.\",\n      \"confidence\": 0.74\n    }\n  ]\n}",
+ "usage": {
+  "in": 1944,
+  "out": 291,
+  "thinking": 1257
+ },
+ "cost_usd": 0.007263
+}

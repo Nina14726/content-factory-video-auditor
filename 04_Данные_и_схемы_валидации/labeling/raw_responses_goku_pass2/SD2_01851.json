@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01851",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character animations, red sash physics and interactions with the minions, and cut transitions.\",\n  \"issues\": [\n    {\n      \"start_s\": 9.5,\n      \"end_s\": 10.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The red ribbon abruptly clips and snaps into a neat headband around the minion's goggles without physical wrapping motion.\",\n      \"explanation\": \"The cloth clips directly through the minion's geometry instead of physically wrapping around his head.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 7.5,\n      \"end_s\": 8.7,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A tripped minion flips and floats upward with unnatural gravity and trajectory.\",\n      \"explanation\": \"The collision dynamics lack realistic momentum and weight during the launch.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1928,
+  "out": 290,
+  "thinking": 882
+ },
+ "cost_usd": 0.005841
+}

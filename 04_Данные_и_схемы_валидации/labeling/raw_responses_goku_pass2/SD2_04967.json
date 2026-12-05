@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04967",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Checked interface elements, text legibility, prompt fidelity across transitions, and visual coherence.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 2.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Mobile app UI buttons contain illegible pseudo-text beneath the header.\",\n      \"explanation\": \"The phone screen renders AI-generated gibberish text along the camera controls.\",\n      \"confidence\": 0.7\n    },\n    {\n      \"start_s\": 10.2,\n      \"end_s\": 12.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Desktop 3D application interface contains garbled pseudo-text.\",\n      \"explanation\": \"Menu bars, timeline labels, and tool options in the software window display scrambled lettering.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1984,
+  "out": 284,
+  "thinking": 1006
+ },
+ "cost_usd": 0.0063255
+}

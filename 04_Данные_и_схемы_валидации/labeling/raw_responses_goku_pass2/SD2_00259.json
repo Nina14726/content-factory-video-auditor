@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00259",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character anatomy, transitions, burned-in text overlays, and prompt adherence regarding setting and shot timings.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 9.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Persistent disclaimer text overlay appears along the top edge, and dialogue subtitles appear near the bottom from 00:07 to 00:09.\",\n      \"explanation\": \"Burned-in text and disclaimer watermarks degrade visual presentation.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 2.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The background consists of an outdoor paved walkway with trees and streetlamps rather than a gray-green roll-up door.\",\n      \"explanation\": \"The prompt specified a cool gray-white tone with a gray-green roll-up door background.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2313,
+  "out": 321,
+  "thinking": 1455
+ },
+ "cost_usd": 0.00839475
+}

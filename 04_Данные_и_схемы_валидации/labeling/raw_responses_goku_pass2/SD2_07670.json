@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_07670",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked prompt adherence across all scenes, character presence, scale consistency, and environmental features.\",\n  \"issues\": [\n    {\n      \"start_s\": 6.0,\n      \"end_s\": 8.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"No bridge passing overhead or waterfalls appear during the stream shot.\",\n      \"explanation\": \"The prompt specified floating beneath a wooden bridge alongside waterfalls, which are omitted.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 9.0,\n      \"end_s\": 10.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The little girl is missing from the overhead view in the final shot.\",\n      \"explanation\": \"Scene 6 asks for the girl admiring the scene from above, but only the tabletop and mug are visible.\",\n      \"confidence\": 0.76\n    }\n  ]\n}",
+ "usage": {
+  "in": 1913,
+  "out": 294,
+  "thinking": 1081
+ },
+ "cost_usd": 0.006591
+}

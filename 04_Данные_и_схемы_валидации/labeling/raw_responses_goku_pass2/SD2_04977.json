@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04977",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked continuity across cuts, prompt adherence for character details, and on-screen overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An 'AI生成' watermark is visible in the top left corner throughout the video.\",\n      \"explanation\": \"A permanent AI generation watermark is overlaid in the upper left.\",\n      \"confidence\": 0.8\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 5.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The pink cherry blossom hairpin specified in the prompt is missing in the first scene.\",\n      \"explanation\": \"Hairpin only appears after the cut at five seconds.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 13.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Burned-in subtitle text '早安' appears at the bottom center.\",\n      \"explanation\": \"Unprompted subtitle text appears on screen during the greeting.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 2470,
+  "out": 394,
+  "thinking": 603
+ },
+ "cost_usd": 0.00559125
+}

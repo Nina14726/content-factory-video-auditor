@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04308",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character clothing continuity, animation transitions, and voice consistency across shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 9.2,\n      \"end_s\": 10.8,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Ah Shuai's voice abruptly switches to an inconsistent deep vocal tone for one line.\",\n      \"explanation\": \"The dialogue line features an abrupt change in voice timbre compared to the character's voice before and after.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 13.5,\n      \"end_s\": 15.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A red graphic with a bone emblem suddenly appears on the front of Ah Shuai's hoodie.\",\n      \"explanation\": \"The character's yellow hoodie lacked this emblem in all preceding shots throughout the scene.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 1957,
+  "out": 299,
+  "thinking": 2035
+ },
+ "cost_usd": 0.01022025
+}

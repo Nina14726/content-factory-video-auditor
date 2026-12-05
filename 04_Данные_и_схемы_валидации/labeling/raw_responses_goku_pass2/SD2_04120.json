@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04120",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.72,\n  \"checked_notes\": \"Inspected scene transitions, anatomy across all 8 montage vignettes, water physics in the pool shot, and audio continuity.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1749,
+  "out": 63,
+  "thinking": 1045
+ },
+ "cost_usd": 0.00546675
+}

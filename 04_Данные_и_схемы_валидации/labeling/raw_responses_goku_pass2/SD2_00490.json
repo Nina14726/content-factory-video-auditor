@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00490",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked character continuity across kitchen shots, background consistency, and lip sync alignment with spoken dialogue.\",\n  \"issues\": [\n    {\n      \"start_s\": 4.5,\n      \"end_s\": 5.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A duplicate octopus character appears on the right side of the counter and vanishes in the subsequent cut.\",\n      \"explanation\": \"An extra octopus figure in matching attire appears briefly before disappearing.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 5.5,\n      \"end_s\": 8.0,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Dialogue plays while the speaking character's mouth remains completely closed.\",\n      \"explanation\": \"The father character delivers dialogue without corresponding mouth animation.\",\n      \"confidence\": 0.74\n    },\n    {\n      \"start_s\": 10.0,\n      \"end_s\": 12.0,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The mother character speaks dialogue while her mouth remains frozen in a static smile.\",\n      \"explanation\": \"No lip movement accompanies the spoken line.\",\n      \"confidence\": 0.73\n    }\n  ]\n}",
+ "usage": {
+  "in": 2113,
+  "out": 382,
+  "thinking": 1463
+ },
+ "cost_usd": 0.0085035
+}

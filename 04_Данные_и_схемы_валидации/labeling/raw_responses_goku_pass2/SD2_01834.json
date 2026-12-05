@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01834",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected camera module consistency, transitions between dynamic scenes, and hand anatomy during screen interaction.\",\n  \"issues\": [\n    {\n      \"start_s\": 6.8,\n      \"end_s\": 7.9,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The rear camera module layout and lens count change compared to earlier close-up shots.\",\n      \"explanation\": \"Earlier cuts depict a three-lens setup, whereas this close-up features five distinct camera apertures in a different arrangement.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1939,
+  "out": 183,
+  "thinking": 983
+ },
+ "cost_usd": 0.00582675
+}

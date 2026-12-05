@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08476",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected rotations, character consistency, hand and prop interactions, and screen overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 12.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A faint 'AI' watermark is visible in the upper-left corner throughout the clip.\",\n      \"explanation\": \"Artificial intelligence generation watermark appears persistently in the top left corner.\",\n      \"confidence\": 0.78\n    }\n  ]\n}",
+ "usage": {
+  "in": 1662,
+  "out": 171,
+  "thinking": 1080
+ },
+ "cost_usd": 0.00593775
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_05171",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked character continuity, prop handling across cuts, audio-visual sync, and visual effects realism.\",\n  \"issues\": [\n    {\n      \"start_s\": 10.5,\n      \"end_s\": 11.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The torn annulment papers disappear from the character's hands and are not on the floor in the wide shot.\",\n      \"explanation\": \"After ripping the papers in the medium shot, neither the pieces nor fragments appear in his hands or around his feet in the wide angle.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1922,
+  "out": 196,
+  "thinking": 1352
+ },
+ "cost_usd": 0.0072465
+}

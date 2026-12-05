@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08257",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected Tai Chi and Bagua formations, typography consistency, transition cuts, and particle dynamics across all storyboard phases.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.2,\n      \"end_s\": 9.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The calligraphy characters embedded around the Bagua rim inconsistently morph between shots rather than retaining identical inscriptions.\",\n      \"explanation\": \"Text around the central disc mutates into unrelated characters across angle changes.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2296,
+  "out": 180,
+  "thinking": 1383
+ },
+ "cost_usd": 0.00758325
+}

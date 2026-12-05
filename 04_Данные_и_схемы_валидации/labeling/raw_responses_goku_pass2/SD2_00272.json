@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00272",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Examined transitions, character anatomy, shoe and outfit consistency, and prompt alignment across scenes.\",\n  \"issues\": [\n    {\n      \"start_s\": 10.5,\n      \"end_s\": 12.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The protagonist stands awake gazing out the window at the moon.\",\n      \"explanation\": \"The prompt specifies diving into bed and falling asleep bathed in moonlight, but she is shown standing by a window instead.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2061,
+  "out": 183,
+  "thinking": 1610
+ },
+ "cost_usd": 0.0082695
+}

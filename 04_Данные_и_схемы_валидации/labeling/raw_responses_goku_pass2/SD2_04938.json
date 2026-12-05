@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04938",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected anatomical consistency of hands on flower stems, facial expressions during transitions, and frame stability across shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 2.8,\n      \"end_s\": 4.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Fingers grasping flower stems appear fused and subtly morph.\",\n      \"explanation\": \"Hand anatomy lacks clean separation and exhibits minor distortion while holding the bouquet.\",\n      \"confidence\": 0.68\n    },\n    {\n      \"start_s\": 7.3,\n      \"end_s\": 8.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"flicker_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Black horizontal framing bars briefly pop in along the edges.\",\n      \"explanation\": \"Unintended matte framing flashes on screen momentarily before the cut.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1820,
+  "out": 277,
+  "thinking": 554
+ },
+ "cost_usd": 0.00448125
+}

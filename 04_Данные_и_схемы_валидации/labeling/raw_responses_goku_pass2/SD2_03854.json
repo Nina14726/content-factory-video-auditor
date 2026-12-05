@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03854",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Carefully evaluated character splitting sequence, facial anatomy transitions, and lip-sync accuracy across shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 8.8,\n      \"end_s\": 10.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The wide-open eyes on both split halves of the outer head rapidly morph and vanish into uniform fleshy texture as the shell peels open.\",\n      \"explanation\": \"The facial features on the peeling outer husk unnaturally dissolve between frames instead of remaining consistent flesh fragments.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2172,
+  "out": 191,
+  "thinking": 1685
+ },
+ "cost_usd": 0.008664
+}

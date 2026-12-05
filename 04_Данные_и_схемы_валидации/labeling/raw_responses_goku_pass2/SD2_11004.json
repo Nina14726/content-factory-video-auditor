@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_11004",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.72,\n  \"checked_notes\": \"Inspected hand anatomy, product continuity across cuts, and speech-to-lip synchronization for any generative artifacts.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1004,
+  "out": 61,
+  "thinking": 775
+ },
+ "cost_usd": 0.003888
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00541",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character proportions, silhouette continuity across cuts, and visual effects during high-speed exchanges.\",\n  \"issues\": [\n    {\n      \"start_s\": 10.5,\n      \"end_s\": 11.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The heavy fighter's bulky silhouette temporarily shrinks to match the proportions of the lean stick figure.\",\n      \"explanation\": \"The distinctive heavy body shape disappears briefly during the strike exchange before reappearing in the next shot.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2662,
+  "out": 183,
+  "thinking": 1014
+ },
+ "cost_usd": 0.00648525
+}

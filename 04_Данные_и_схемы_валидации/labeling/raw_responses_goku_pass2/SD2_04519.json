@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04519",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected character wardrobe continuity across scene cuts and physical interaction when diving into bed.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.5,\n      \"end_s\": 9.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The outfit changes inconsistently between scenes, dropping the sheer floral organza overlay for a plain strap dress.\",\n      \"explanation\": \"Wardrobe lacks continuity across cuts, alternating between different black dresses.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 9.3,\n      \"end_s\": 10.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The character dives onto the mattress with rigid motion and partially clips into the bedding.\",\n      \"explanation\": \"Unnatural movement and lack of proper soft-body physics collision upon landing on the bed.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2052,
+  "out": 290,
+  "thinking": 1347
+ },
+ "cost_usd": 0.00767775
+}

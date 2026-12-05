@@ -1,0 +1,6 @@
+clip_id,video_path,prompt,duration,has_audio
+gold_v3_seedance,/workspace/mfdp/hw4/dataset/videos/gold/turn_around_v3_seedance25.mp4,/workspace/mfdp/hw3/gen/prompt_v2_before_cuts.md,30.041667,1
+gold_v3_wan,/workspace/mfdp/hw4/dataset/videos/gold/turn_around_v3_wan30.mp4,/workspace/mfdp/hw3/gen/prompt_v2_before_cuts.md,30.022993,1
+gold_v4_seedance,/workspace/mfdp/hw4/dataset/videos/gold/turn_around_v4_seedance25.mp4,/workspace/mfdp/hw3/gen/prompt_v2.md,30.041667,1
+gold_v4_wan,/workspace/mfdp/hw4/dataset/videos/gold/turn_around_v4_wan30.mp4,/workspace/mfdp/hw3/gen/prompt_v2.md,30.022993,1
+gold_take1_seedance,/workspace/mfdp/hw4/dataset/videos/gold/take1_seedance_v5prompt.mp4,/workspace/mfdp/reel_compare/prompt_v3_30s.txt,30.041667,1

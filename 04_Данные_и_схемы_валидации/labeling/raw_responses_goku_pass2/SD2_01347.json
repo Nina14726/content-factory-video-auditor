@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01347",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected lip synchronization, audience facial anatomy across crowd shots, and prompt script adherence.\",\n  \"issues\": [\n    {\n      \"start_s\": 8.0,\n      \"end_s\": 10.8,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The speaker omits the final phrase of the prompted speech ('and it will truly be great').\",\n      \"explanation\": \"The dialogue concludes after '会越来越好' without delivering the remaining line requested in the prompt.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 11.0,\n      \"end_s\": 13.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"Multiple audience members in the foreground have distorted facial features and unnatural mouth shapes during the chant.\",\n      \"explanation\": \"AI generation artifacts cause warping and anatomical deformities on several audience members in front of the stage.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2300,
+  "out": 304,
+  "thinking": 1775
+ },
+ "cost_usd": 0.00952125
+}

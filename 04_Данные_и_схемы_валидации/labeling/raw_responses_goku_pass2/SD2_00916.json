@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00916",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.72,\n  \"checked_notes\": \"Inspected tear physics and facial anatomy during the zoom-out transition, as well as jewelry consistency and feather adornments.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 1912,
+  "out": 63,
+  "thinking": 1499
+ },
+ "cost_usd": 0.0072915
+}

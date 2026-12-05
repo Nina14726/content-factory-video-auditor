@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08419",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected hand anatomy during gestures, lip sync against Chinese dialogue, and overlay artifacts across all frames.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"An 'AI 生成' watermark overlay is visible in the top left corner throughout the entire clip.\",\n      \"explanation\": \"Persistent system-generated watermark text appears in the upper-left corner.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2246,
+  "out": 177,
+  "thinking": 1136
+ },
+ "cost_usd": 0.00660825
+}

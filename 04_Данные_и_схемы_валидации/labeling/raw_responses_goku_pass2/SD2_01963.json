@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_01963",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked character anatomy, sword handling consistency, and rendering across scene transitions.\",\n  \"issues\": [\n    {\n      \"start_s\": 3.8,\n      \"end_s\": 4.6,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A duplicate floating sword blade appears on the ground alongside the planted sword.\",\n      \"explanation\": \"When the character plunges the blade into the ground, an extraneous dark sword blade renders flat on the surface.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 6.8,\n      \"end_s\": 7.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"blur_distortion\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Facial features blur and distort during the upward swing.\",\n      \"explanation\": \"The character's facial structure temporarily loses definition and warps during motion.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1857,
+  "out": 282,
+  "thinking": 1673
+ },
+ "cost_usd": 0.008724
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03986",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected rider anatomy, wing design compared to prompt instructions, and transitions during high-speed camera turns.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The insect features translucent organic-style membranous wings rather than rusty bronze mechanical wings.\",\n      \"explanation\": \"Prompt specified rusty bronze mechanical wings, but the generated creature has transparent veined insect wings.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 4.0,\n      \"end_s\": 6.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The rider's lower limbs blur and fuse into the mechanical chassis during the fast tracking turn.\",\n      \"explanation\": \"Anatomy and mechanical structure blend together inconsistently under rapid motion blur.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1482,
+  "out": 299,
+  "thinking": 810
+ },
+ "cost_usd": 0.00527025
+}

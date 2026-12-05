@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08818",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.32,\n  \"checked_notes\": \"Checked prop continuity of the glowing Heart Gu orb, character hand anatomy during wrist grab, and lip-sync synchronization in close-up dialogue shots.\",\n  \"issues\": [\n    {\n      \"start_s\": 6.8,\n      \"end_s\": 10.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The glowing Gu bell prop held by the female lead disappears between cuts.\",\n      \"explanation\": \"She holds the glowing orb until she lowers her arm, but it vanishes from her hand in the subsequent wide shot and wrist-grab close-up.\",\n      \"confidence\": 0.74\n    },\n    {\n      \"start_s\": 8.5,\n      \"end_s\": 10.4,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"anatomy\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The female lead's thumb and hand shape appear unnaturally bent and slightly fused when grasped.\",\n      \"explanation\": \"Her fingers exhibit awkward proportions and distorted joints under the male lead's grip.\",\n      \"confidence\": 0.68\n    },\n    {\n      \"start_s\": 13.0,\n      \"end_s\": 15.0,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Dialogue plays without corresponding lip movement.\",\n      \"explanation\": \"The male lead's lips remain stationary while the final line '你逃不掉了' is clearly spoken.\",\n      \"confidence\": 0.76\n    }\n  ]\n}",
+ "usage": {
+  "in": 2257,
+  "out": 427,
+  "thinking": 1915
+ },
+ "cost_usd": 0.01047525
+}

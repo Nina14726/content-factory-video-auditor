@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04808",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked visual fidelity across cuts, prompt adherence for each shot, and facial/liquid interactions during the eating scene.\",\n  \"issues\": [\n    {\n      \"start_s\": 5.0,\n      \"end_s\": 6.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The rapid cleaver chopping of the meat specified in Shot 5 is absent.\",\n      \"explanation\": \"Shot 5 depicts hands opening the creature instead of the scripted continuous chopping of meat slices.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 11.5,\n      \"end_s\": 14.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Fluorescent blue droplets on the lips and chin float unnaturally.\",\n      \"explanation\": \"The blue liquid particles appear statically pasted onto the skin rather than interacting naturally with facial movement and gravity.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 3266,
+  "out": 299,
+  "thinking": 2467
+ },
+ "cost_usd": 0.012822
+}

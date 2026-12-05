@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04331",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.2,\n  \"checked_notes\": \"Inspected character continuity, firearm handling, running mechanics, and close-up bullet physics.\",\n  \"issues\": [\n    {\n      \"start_s\": 7.5,\n      \"end_s\": 9.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"An entire unfired ammunition cartridge, including the brass casing and primer, flies past the character's face.\",\n      \"explanation\": \"Only the bullet projectile should be fired, but the full unspent cartridge casing is depicted in flight.\",\n      \"confidence\": 0.78\n    }\n  ]\n}",
+ "usage": {
+  "in": 1572,
+  "out": 182,
+  "thinking": 969
+ },
+ "cost_usd": 0.00549525
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02338",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected character facial motion, lip synchronization during dialogue, hand anatomy, and background elements.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 1.8,\n      \"category\": \"audio_issue\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The presenter's mouth remains fixed in an open smile while full dialogue is spoken.\",\n      \"explanation\": \"Speech plays on the audio track without corresponding lip and jaw movement.\",\n      \"confidence\": 0.74\n    },\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 5.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A small AI badge icon is visible in the upper-left corner.\",\n      \"explanation\": \"Persistent synthetic generation watermark overlay in the frame.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1144,
+  "out": 275,
+  "thinking": 1033
+ },
+ "cost_usd": 0.005763
+}

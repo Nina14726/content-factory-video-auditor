@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_10009",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.78,\n  \"checked_notes\": \"Carefully evaluated character rendering, audio-visual sync, editing cuts, text overlays, and screen capture continuity throughout the video.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 3275,
+  "out": 64,
+  "thinking": 1379
+ },
+ "cost_usd": 0.0078675
+}

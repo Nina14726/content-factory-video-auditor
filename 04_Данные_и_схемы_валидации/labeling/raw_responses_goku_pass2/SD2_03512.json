@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03512",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected character spatial continuity across cuts, hand/finger consistency, and persistent overlay watermarks.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A text watermark reading 'KusArt' is visible in the upper-left of both video panels.\",\n      \"explanation\": \"A static watermark logo persists in the upper-left corner throughout the entire clip.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 3.8,\n      \"end_s\": 5.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The positions of the blue-dressed and red-dressed characters flip across the cut in the upper panel.\",\n      \"explanation\": \"The animated idols abruptly swap stage positions relative to the camera between the wide shot and the medium shot.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1957,
+  "out": 304,
+  "thinking": 1246
+ },
+ "cost_usd": 0.00728025
+}

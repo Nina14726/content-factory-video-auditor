@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08562",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked facial anatomy, lip sync, and hand interactions with the bottle, along with verifying prompt branding elements.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_wrong\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The bottle held by the speaker has distinct branding that is not 'The Ordinary', and the brand name is never mentioned.\",\n      \"explanation\": \"The prompt specifies a UGC video for 'The Ordinary', but the product shown features entirely different packaging and branding.\",\n      \"confidence\": 0.76\n    }\n  ]\n}",
+ "usage": {
+  "in": 1926,
+  "out": 196,
+  "thinking": 1809
+ },
+ "cost_usd": 0.00896325
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03284",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Inspected droplet morphing sequence, facial rendering, text legibility on the skincare label, and corner UI overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 10.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A semi-transparent four-pointed star logo persists in the bottom right corner.\",\n      \"explanation\": \"An AI platform generation watermark is visible in the lower right corner across shots.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 1640,
+  "out": 179,
+  "thinking": 786
+ },
+ "cost_usd": 0.00484875
+}

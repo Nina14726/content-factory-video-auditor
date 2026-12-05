@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03990",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected prop continuity across all four comic panels, hand movements, text pop-ups, and corner watermarks.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 6.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A signature watermark reading 'By CristinaAM' appears in the bottom-right corner throughout the video.\",\n      \"explanation\": \"Visible artist signature overlay remains burned into the lower right corner.\",\n      \"confidence\": 0.8\n    },\n    {\n      \"start_s\": 1.5,\n      \"end_s\": 2.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A coffee mug labeled 'MEETING FUEL' suddenly pops into existence between the character's hands in panel 3.\",\n      \"explanation\": \"The prop abruptly appears on the cluttered desk without entering the frame naturally.\",\n      \"confidence\": 0.75\n    },\n    {\n      \"start_s\": 1.5,\n      \"end_s\": 2.8,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The coffee mug held in panel 1 vanishes abruptly as the character's pose snaps to the laptop.\",\n      \"explanation\": \"The held object disappears into thin air instead of being placed down.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 1180,
+  "out": 413,
+  "thinking": 1145
+ },
+ "cost_usd": 0.0067275
+}

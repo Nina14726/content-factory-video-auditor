@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08492",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"clean\",\n  \"clean_confidence\": 0.8,\n  \"checked_notes\": \"Inspected anatomical consistency, outfit transitions against the script, and audio synchronization across cut points.\",\n  \"issues\": []\n}",
+ "usage": {
+  "in": 2541,
+  "out": 56,
+  "thinking": 582
+ },
+ "cost_usd": 0.00429825
+}

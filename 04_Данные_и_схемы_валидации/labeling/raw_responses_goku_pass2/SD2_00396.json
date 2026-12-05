@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_00396",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Checked prompt adherence during cat interaction, character transformation consistency, and physical landing dynamics.\",\n  \"issues\": [\n    {\n      \"start_s\": 10.0,\n      \"end_s\": 14.5,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The cat floats behind the character and its tail does not brush across her eyes.\",\n      \"explanation\": \"The script required the cat to land on her shoulder and brush its tail across her blue eyes, which does not occur.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 10.0,\n      \"end_s\": 14.5,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The cat hovers stiffly in mid-air near the character's shoulder without contact.\",\n      \"explanation\": \"The feline asset floats unnaturally like a detached layer rather than physically perching on the shoulder.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 2378,
+  "out": 306,
+  "thinking": 922
+ },
+ "cost_usd": 0.0063885
+}

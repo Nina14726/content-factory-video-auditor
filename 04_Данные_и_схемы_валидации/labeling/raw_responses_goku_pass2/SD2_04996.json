@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_04996",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Checked character formation consistency, spatial transitions between glyphs, and overlay elements throughout the sequence.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.1,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Persistent platform watermark and user ID overlay along with an AI generation badge appear in the corners and jump positions mid-video.\",\n      \"explanation\": \"Overlays and burned-in platform badges are present on the footage.\",\n      \"confidence\": 0.78\n    },\n    {\n      \"start_s\": 6.7,\n      \"end_s\": 7.4,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"morphing\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The character '王' abruptly repositions from the right side into the center beneath the mech head during the lightning flash.\",\n      \"explanation\": \"Discontinuous jump in character placement occurs during the transition rather than a smooth motion.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 2816,
+  "out": 302,
+  "thinking": 1287
+ },
+ "cost_usd": 0.00807075
+}

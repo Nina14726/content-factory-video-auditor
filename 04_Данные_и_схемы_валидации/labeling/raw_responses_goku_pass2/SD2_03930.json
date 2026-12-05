@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03930",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.3,\n  \"checked_notes\": \"Inspected cutting dynamics, prompt execution regarding reverse assembly, text overlays, and watermark artifacts.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"watermark\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"A persistent 'yapper' logo is visible in the top-left corner.\",\n      \"explanation\": \"Visible logo overlay throughout the video.\",\n      \"confidence\": 0.7\n    },\n    {\n      \"start_s\": 10.5,\n      \"end_s\": 12.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"story_breaking\",\n      \"observed_fact\": \"The video hard cuts directly to the intact cake instead of reversing the collapse footage into a magic assembly.\",\n      \"explanation\": \"Prompt required reversing footage to depict magical reassembly, but a jump cut was used instead.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 12.2,\n      \"end_s\": 15.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Burned-in text 'Nature is healing' appears across the cake.\",\n      \"explanation\": \"Unsolicited text overlay displays across the final frames.\",\n      \"confidence\": 0.68\n    }\n  ]\n}",
+ "usage": {
+  "in": 1896,
+  "out": 401,
+  "thinking": 655
+ },
+ "cost_usd": 0.005382
+}

@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_05104",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.2,\n  \"checked_notes\": \"Inspected character hand interactions, continuity between close-ups and wide curtain call shot, and presence of text overlays.\",\n  \"issues\": [\n    {\n      \"start_s\": 2.5,\n      \"end_s\": 12.0,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"text_artifact\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"Burned-in Chinese subtitles appear on screen during dialogue segments.\",\n      \"explanation\": \"Dialogue subtitles are overlaid onto the footage.\",\n      \"confidence\": 0.8\n    },\n    {\n      \"start_s\": 11.5,\n      \"end_s\": 12.5,\n      \"category\": \"directorial_issue\",\n      \"subcategory\": \"object_continuity\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"The sword's position relative to the farmer abruptly shifts across the cut.\",\n      \"explanation\": \"The sword is aimed directly against the farmer's head in the close-up, but the wide shot shows the heroine standing several paces behind him with the blade lowered.\",\n      \"confidence\": 0.75\n    }\n  ]\n}",
+ "usage": {
+  "in": 2453,
+  "out": 302,
+  "thinking": 1303
+ },
+ "cost_usd": 0.0078585
+}

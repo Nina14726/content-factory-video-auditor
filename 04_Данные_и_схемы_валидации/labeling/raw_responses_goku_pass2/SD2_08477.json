@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_08477",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.25,\n  \"checked_notes\": \"Inspected character interaction with the ice cream cone, hand movements, face details, and prompt camera directions.\",\n  \"issues\": [\n    {\n      \"start_s\": 11.0,\n      \"end_s\": 12.2,\n      \"category\": \"visual_defect\",\n      \"subcategory\": \"physics\",\n      \"severity\": \"visual\",\n      \"observed_fact\": \"A dollop of ice cream suddenly appears on her nose without physical contact, while the ice cream cone remains completely intact.\",\n      \"explanation\": \"Her nose does not touch the ice cream as she pretends to take a bite, but cream spontaneously appears on her nose while the cone surface is unchanged.\",\n      \"confidence\": 0.76\n    }\n  ]\n}",
+ "usage": {
+  "in": 2412,
+  "out": 200,
+  "thinking": 1568
+ },
+ "cost_usd": 0.008439
+}

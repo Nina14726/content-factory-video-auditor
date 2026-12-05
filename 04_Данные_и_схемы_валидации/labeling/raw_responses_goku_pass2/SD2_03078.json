@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03078",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\"verdict\":\"defects\",\"clean_confidence\":0.3,\"checked_notes\":\"Checked video transitions, hand anatomy, bottle labels, liquid physics, and final title text.\",\"issues\":[{\"start_s\":13.8,\"end_s\":15.2,\"category\":\"visual_defect\",\"subcategory\":\"text_artifact\",\"severity\":\"minor\",\"observed_fact\":\"The on-screen text displays 'Bikin Hari Makin GOLTA!' with a 'T' instead of 'GOLDA!'.\",\"explanation\":\"The final title card misspells the brand slogan as 'GOLTA!' instead of 'GOLDA!'.\",\"confidence\":0.78}]}",
+ "usage": {
+  "in": 2255,
+  "out": 140,
+  "thinking": 1157
+ },
+ "cost_usd": 0.006555
+}

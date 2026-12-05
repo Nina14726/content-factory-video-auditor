@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_03389",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Evaluated scene transitions, hand anatomy, prop extractions, audio sync, and adherence to scripted dialogue and SFX.\",\n  \"issues\": [\n    {\n      \"start_s\": 7.0,\n      \"end_s\": 9.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"sound\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The exaggerated comedic smack sound effect on the hit is missing.\",\n      \"explanation\": \"The prompt specified an exaggerated comedic smack sound effect when the woman slaps the man, but no impact sound effect occurs.\",\n      \"confidence\": 0.72\n    },\n    {\n      \"start_s\": 12.0,\n      \"end_s\": 15.0,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The woman does not deliver the closing line to the camera.\",\n      \"explanation\": \"The prompt specified the woman speaks the line 'I told you earlier, you wouldn't listen' at the end, but only baby crying audio plays while she remains silent.\",\n      \"confidence\": 0.78\n    }\n  ]\n}",
+ "usage": {
+  "in": 2927,
+  "out": 318,
+  "thinking": 1084
+ },
+ "cost_usd": 0.00745275
+}

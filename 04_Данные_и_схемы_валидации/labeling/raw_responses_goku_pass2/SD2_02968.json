@@ -1,0 +1,12 @@
+{
+ "clip_id": "SD2_02968",
+ "model": "gemini-3.8-flash",
+ "pass": 2,
+ "text": "{\n  \"verdict\": \"defects\",\n  \"clean_confidence\": 0.35,\n  \"checked_notes\": \"Carefully evaluated character wardrobe, prompt adherence across both segments, and lip synchronization.\",\n  \"issues\": [\n    {\n      \"start_s\": 0.0,\n      \"end_s\": 30.1,\n      \"category\": \"script_mismatch\",\n      \"subcategory\": \"prompt_element_missing\",\n      \"severity\": \"minor\",\n      \"observed_fact\": \"The female character is not wearing a bracelet on either wrist.\",\n      \"explanation\": \"The prompt specified that she should be wearing a necklace and bracelet, but only the necklace and earrings are present.\",\n      \"confidence\": 0.72\n    }\n  ]\n}",
+ "usage": {
+  "in": 4749,
+  "out": 179,
+  "thinking": 1730
+ },
+ "cost_usd": 0.0107205
+}
