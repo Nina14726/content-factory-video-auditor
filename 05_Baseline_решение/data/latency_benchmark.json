@@ -1,0 +1,9 @@
+{
+  "n_clips": 40,
+  "opencv_ms_median": 943.0502495015389,
+  "opencv_ms_mean": 1007.9167441496793,
+  "clip_ms_1thr": 344.6540155000548,
+  "clip_ms_8thr": 77.5705134983582,
+  "clip_params_m": 151.277313,
+  "clip_size_mb_fp32": 577.0771522521973
+}
